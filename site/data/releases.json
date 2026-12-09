@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 01:23",
+ "updated_at": "2026-12-10 02:29",
  "source": "YES24 LP(Vinyl) 전문관 신상품·베스트셀러·스테디셀러",
  "items": [
   {
@@ -18,13 +18,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2006-09-15",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 79,
-   "steady_rank": 28,
-   "in_new": false
+   "steady_rank": 28
   },
   {
    "id": "yes24-201268790",
@@ -68,13 +68,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2011-03-22",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 50,
-   "in_new": false
+   "steady_rank": 50
   },
   {
    "id": "yes24-13160167",
@@ -94,13 +94,13 @@
     "180g / 게이트폴드 / 일반반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2014-06-23",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 110,
-   "in_new": false
+   "steady_rank": 110
   },
   {
    "id": "yes24-14755609",
@@ -118,13 +118,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2014-10-08",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 119,
-   "steady_rank": 61,
-   "in_new": false
+   "steady_rank": 61
   },
   {
    "id": "yes24-15022746",
@@ -142,13 +142,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2014-10-30",
    "genre": "POP",
    "limited": true,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 88,
-   "in_new": false
+   "steady_rank": 88
   },
   {
    "id": "yes24-15172263",
@@ -168,13 +168,13 @@
     "180g"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2014-11-12",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 109,
-   "in_new": false
+   "steady_rank": 109
   },
   {
    "id": "yes24-15259665",
@@ -194,13 +194,13 @@
     "180g"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2014-11-25",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 84,
-   "in_new": false
+   "steady_rank": 84
   },
   {
    "id": "yes24-200730201",
@@ -246,13 +246,13 @@
     "180g / 게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2015-01-28",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 104,
-   "in_new": false
+   "steady_rank": 104
   },
   {
    "id": "yes24-18821188",
@@ -272,13 +272,13 @@
     "180g / 게이트폴드"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2015-06-29",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 23,
-   "in_new": false
+   "steady_rank": 23
   },
   {
    "id": "yes24-19677021",
@@ -298,13 +298,13 @@
     "게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2015-08-03",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 102,
-   "in_new": false
+   "steady_rank": 102
   },
   {
    "id": "yes24-22493354",
@@ -322,13 +322,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2015-10-27",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 10,
-   "steady_rank": 2,
-   "in_new": false
+   "steady_rank": 2
   },
   {
    "id": "yes24-23028378",
@@ -348,13 +348,13 @@
     "180g"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2015-11-10",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 118,
-   "steady_rank": 12,
-   "in_new": false
+   "steady_rank": 12
   },
   {
    "id": "yes24-22923497",
@@ -372,13 +372,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2015-11-26",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 108,
-   "in_new": false
+   "steady_rank": 108
   },
   {
    "id": "yes24-20908418",
@@ -398,13 +398,13 @@
     "180g / 2015년 리믹스 & 리마스터링"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2015-12-04",
    "genre": "POP",
    "limited": true,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 64,
-   "in_new": false
+   "steady_rank": 64
   },
   {
    "id": "yes24-23386259",
@@ -424,13 +424,13 @@
     "180g / 디지털 다운로드 코드 삽입"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2015-12-07",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 111,
-   "in_new": false
+   "steady_rank": 111
   },
   {
    "id": "yes24-24752582",
@@ -450,13 +450,13 @@
     "180g / 리마스터링"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2016-03-02",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 78,
-   "steady_rank": 80,
-   "in_new": false
+   "steady_rank": 80
   },
   {
    "id": "yes24-26031358",
@@ -476,13 +476,13 @@
     "180g / 게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2016-04-18",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 120,
-   "in_new": false
+   "steady_rank": 120
   },
   {
    "id": "yes24-27135832",
@@ -502,13 +502,13 @@
     "게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2016-05-11",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 11,
-   "in_new": false
+   "steady_rank": 11
   },
   {
    "id": "yes24-27135841",
@@ -528,13 +528,13 @@
     "게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2016-05-11",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 13,
-   "in_new": false
+   "steady_rank": 13
   },
   {
    "id": "yes24-27135831",
@@ -554,13 +554,13 @@
     "게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2016-05-11",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 49,
-   "steady_rank": 5,
-   "in_new": false
+   "steady_rank": 5
   },
   {
    "id": "yes24-28073708",
@@ -578,13 +578,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2016-06-03",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 18,
-   "steady_rank": 1,
-   "in_new": false
+   "steady_rank": 1
   },
   {
    "id": "yes24-29429563",
@@ -602,13 +602,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2016-07-19",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 45,
-   "in_new": false
+   "steady_rank": 45
   },
   {
    "id": "yes24-29429565",
@@ -628,13 +628,13 @@
     "게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2016-07-19",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 94,
-   "steady_rank": 26,
-   "in_new": false
+   "steady_rank": 26
   },
   {
    "id": "yes24-33152451",
@@ -654,13 +654,13 @@
     "180g / 리마스터링"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2016-11-02",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 117,
-   "steady_rank": 57,
-   "in_new": false
+   "steady_rank": 57
   },
   {
    "id": "yes24-32972296",
@@ -678,13 +678,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2016-12-29",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 69,
-   "in_new": false
+   "steady_rank": 69
   },
   {
    "id": "yes24-36552023",
@@ -704,13 +704,13 @@
     "180g / 게이트폴드 / 45rpm"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2017-03-31",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 107,
-   "in_new": false
+   "steady_rank": 107
   },
   {
    "id": "yes24-35879057",
@@ -728,13 +728,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2017-04-07",
    "genre": "사운드트랙(OST)",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 116,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-41008373",
@@ -754,13 +754,13 @@
     "12p 부클릿 / 180g"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2017-05-23",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 43,
-   "in_new": false
+   "steady_rank": 43
   },
   {
    "id": "yes24-42720349",
@@ -780,13 +780,13 @@
     "180g / 게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2017-06-21",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 77,
-   "steady_rank": 27,
-   "in_new": false
+   "steady_rank": 27
   },
   {
    "id": "yes24-56746754",
@@ -806,13 +806,13 @@
     "180g / 디럭스 게이트폴드 에디션"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2017-11-30",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 37,
-   "in_new": false
+   "steady_rank": 37
   },
   {
    "id": "yes24-56746759",
@@ -832,13 +832,13 @@
     "180g HG Vigrin Vinyl / 디럭스 게이트폴드 / 보너스 트랙"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2017-11-30",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 115,
-   "steady_rank": 52,
-   "in_new": false
+   "steady_rank": 52
   },
   {
    "id": "yes24-60515602",
@@ -856,13 +856,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2018-05-07",
    "genre": "클래식",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 114,
-   "steady_rank": 55,
-   "in_new": false
+   "steady_rank": 55
   },
   {
    "id": "yes24-60672129",
@@ -880,13 +880,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2018-05-09",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 22,
-   "in_new": false
+   "steady_rank": 22
   },
   {
    "id": "yes24-60020073",
@@ -906,13 +906,13 @@
     "180g"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2018-05-14",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 85,
-   "in_new": false
+   "steady_rank": 85
   },
   {
    "id": "yes24-60020125",
@@ -932,13 +932,13 @@
     "180g / 컬러 한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2018-05-14",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 68,
-   "in_new": false
+   "steady_rank": 68
   },
   {
    "id": "yes24-58268412",
@@ -956,13 +956,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2018-05-30",
    "genre": "사운드트랙(OST)",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 41,
-   "in_new": false
+   "steady_rank": 41
   },
   {
    "id": "yes24-61411521",
@@ -980,13 +980,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2018-06-12",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 58,
-   "in_new": false
+   "steady_rank": 58
   },
   {
    "id": "yes24-200730407",
@@ -1032,13 +1032,13 @@
     "게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2018-08-10",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 65,
-   "steady_rank": 53,
-   "in_new": false
+   "steady_rank": 53
   },
   {
    "id": "yes24-66998235",
@@ -1058,13 +1058,13 @@
     "180g / 게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2018-12-06",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 36,
-   "in_new": false
+   "steady_rank": 36
   },
   {
    "id": "yes24-67743200",
@@ -1084,13 +1084,13 @@
     "180g / 게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2019-01-18",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 113,
-   "in_new": false
+   "steady_rank": 113
   },
   {
    "id": "yes24-66791499",
@@ -1110,13 +1110,13 @@
     "180g / 게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2019-02-12",
    "genre": "사운드트랙(OST)",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 87,
-   "in_new": false
+   "steady_rank": 87
   },
   {
    "id": "yes24-68817192",
@@ -1134,13 +1134,13 @@
    "imported": false,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2019-03-14",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 93,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-74265611",
@@ -1160,13 +1160,13 @@
     "게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2019-06-07",
    "genre": "사운드트랙(OST)",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 62,
-   "in_new": false
+   "steady_rank": 62
   },
   {
    "id": "yes24-201368499",
@@ -1212,13 +1212,13 @@
     "180g"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2019-08-02",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 79,
-   "in_new": false
+   "steady_rank": 79
   },
   {
    "id": "yes24-77251749",
@@ -1236,13 +1236,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2019-08-09",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 34,
-   "steady_rank": 6,
-   "in_new": false
+   "steady_rank": 6
   },
   {
    "id": "yes24-77251748",
@@ -1260,13 +1260,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2019-08-09",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 92,
-   "steady_rank": 82,
-   "in_new": false
+   "steady_rank": 82
   },
   {
    "id": "yes24-78907717",
@@ -1286,13 +1286,13 @@
     "180g"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2019-10-01",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 40,
-   "in_new": false
+   "steady_rank": 40
   },
   {
    "id": "yes24-90762843",
@@ -1312,13 +1312,13 @@
     "한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2020-06-26",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 49,
-   "in_new": false
+   "steady_rank": 49
   },
   {
    "id": "yes24-92099215",
@@ -1336,13 +1336,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2020-08-31",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 72,
-   "in_new": false
+   "steady_rank": 72
   },
   {
    "id": "yes24-94415686",
@@ -1360,13 +1360,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2020-12-01",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 99,
-   "in_new": false
+   "steady_rank": 99
   },
   {
    "id": "yes24-99029196",
@@ -1386,13 +1386,13 @@
     "180g / 게이트폴드 / 리마스터링"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2021-05-21",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 89,
-   "in_new": false
+   "steady_rank": 89
   },
   {
    "id": "yes24-103284817",
@@ -1412,13 +1412,13 @@
     "재발매"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2021-08-19",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 112,
-   "steady_rank": 76,
-   "in_new": false
+   "steady_rank": 76
   },
   {
    "id": "yes24-104987751",
@@ -1436,13 +1436,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2021-11-11",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 71,
-   "in_new": false
+   "steady_rank": 71
   },
   {
    "id": "yes24-105160846",
@@ -1462,13 +1462,13 @@
     "리마스터링"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2021-11-30",
    "genre": "사운드트랙(OST)",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 31,
-   "in_new": false
+   "steady_rank": 31
   },
   {
    "id": "yes24-108668638",
@@ -1488,13 +1488,13 @@
     "재킷 상단에 2cm 가량 갈라짐이 있습니다."
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2022-04-18",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 101,
-   "in_new": false
+   "steady_rank": 101
   },
   {
    "id": "yes24-107849852",
@@ -1514,13 +1514,13 @@
     "리마스터링 / 게이트폴드"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2022-05-13",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 38,
-   "in_new": false
+   "steady_rank": 38
   },
   {
    "id": "yes24-103054185",
@@ -1540,13 +1540,13 @@
     "Clear with Red & Green \"Christmas Party\" Swirl Vinyl"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2022-07-26",
    "genre": "사운드트랙(OST)",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 64,
-   "steady_rank": 91,
-   "in_new": false
+   "steady_rank": 91
   },
   {
    "id": "yes24-113789415",
@@ -1567,13 +1567,13 @@
     "000장 넘버링 한정반 / 오리지널 릴테이프 복원"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2022-10-28",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 30,
-   "in_new": false
+   "steady_rank": 30
   },
   {
    "id": "yes24-108550397",
@@ -1594,13 +1594,13 @@
     "스물하나' 수록"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2022-12-06",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 103,
-   "in_new": false
+   "steady_rank": 103
   },
   {
    "id": "yes24-116192622",
@@ -1618,13 +1618,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2022-12-20",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 44,
-   "in_new": false
+   "steady_rank": 44
   },
   {
    "id": "yes24-119697146",
@@ -1644,13 +1644,13 @@
     "게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2023-06-23",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 47,
-   "in_new": false
+   "steady_rank": 47
   },
   {
    "id": "yes24-119503142",
@@ -1670,13 +1670,13 @@
     "180g / 게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2023-06-30",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 29,
-   "in_new": false
+   "steady_rank": 29
   },
   {
    "id": "yes24-118755404",
@@ -1694,13 +1694,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2023-07-11",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 35,
-   "in_new": false
+   "steady_rank": 35
   },
   {
    "id": "yes24-102592220",
@@ -1718,13 +1718,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2023-08-10",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 91,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-121177381",
@@ -1742,13 +1742,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2023-08-14",
    "genre": "사운드트랙(OST)",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 75,
-   "in_new": false
+   "steady_rank": 75
   },
   {
    "id": "yes24-96860421",
@@ -1768,13 +1768,13 @@
     "재수입 / 한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2023-08-22",
    "genre": "사운드트랙(OST)",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 76,
-   "steady_rank": 18,
-   "in_new": false
+   "steady_rank": 18
   },
   {
    "id": "yes24-4102723",
@@ -1792,13 +1792,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2023-08-30",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 24,
-   "in_new": false
+   "steady_rank": 24
   },
   {
    "id": "yes24-121994620",
@@ -1816,13 +1816,13 @@
    "imported": false,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2023-08-30",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 65,
-   "in_new": false
+   "steady_rank": 65
   },
   {
    "id": "yes24-120189812",
@@ -1842,13 +1842,13 @@
     "10곡 수록 / 디럭스 에디션"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2023-09-22",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 21,
-   "in_new": false
+   "steady_rank": 21
   },
   {
    "id": "yes24-118958147",
@@ -1866,13 +1866,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2023-09-25",
    "genre": "클래식",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 48,
-   "in_new": false
+   "steady_rank": 48
   },
   {
    "id": "yes24-122443913",
@@ -1890,13 +1890,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2023-10-06",
    "genre": "POP",
    "limited": true,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 95,
-   "in_new": false
+   "steady_rank": 95
   },
   {
    "id": "yes24-122969650",
@@ -1916,13 +1916,13 @@
     "180g / 게이트폴드 / 리마스터링"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2023-10-25",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 32,
-   "in_new": false
+   "steady_rank": 32
   },
   {
    "id": "yes24-108235723",
@@ -1942,13 +1942,13 @@
     "2022 HQ 리마스터링 / 한정반 / 180g"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2023-12-15",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 51,
-   "in_new": false
+   "steady_rank": 51
   },
   {
    "id": "yes24-123036281",
@@ -1968,13 +1968,13 @@
     "180g / 한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2023-12-20",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 17,
-   "in_new": false
+   "steady_rank": 17
   },
   {
    "id": "yes24-122954928",
@@ -1994,13 +1994,13 @@
     "일본반 / 완전 생산 한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2023-12-20",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 106,
-   "in_new": false
+   "steady_rank": 106
   },
   {
    "id": "yes24-59271452",
@@ -2020,13 +2020,13 @@
     "180g / 디럭스 게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2023-12-21",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 118,
-   "in_new": false
+   "steady_rank": 118
   },
   {
    "id": "yes24-119153111",
@@ -2046,13 +2046,13 @@
     "재발매"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2024-01-03",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 7,
-   "in_new": false
+   "steady_rank": 7
   },
   {
    "id": "yes24-124027560",
@@ -2072,13 +2072,13 @@
     "8p 부클릿 + 스티커 2종 세트 + 엽서 1종 + 홀로그램 포토 카드 7종"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2024-01-22",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 78,
-   "in_new": false
+   "steady_rank": 78
   },
   {
    "id": "yes24-122881188",
@@ -2098,13 +2098,13 @@
     "한정반 / 45rpm"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2024-01-26",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 39,
-   "in_new": false
+   "steady_rank": 39
   },
   {
    "id": "yes24-123688072",
@@ -2124,13 +2124,13 @@
     "재발매 / 게이트폴드"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2024-01-30",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 98,
-   "in_new": false
+   "steady_rank": 98
   },
   {
    "id": "yes24-123297636",
@@ -2150,13 +2150,13 @@
     "게이트폴드 / 인서트"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2024-01-31",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 105,
-   "in_new": false
+   "steady_rank": 105
   },
   {
    "id": "yes24-122963778",
@@ -2176,13 +2176,13 @@
     "180g"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2024-02-22",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 110,
-   "steady_rank": 54,
-   "in_new": false
+   "steady_rank": 54
   },
   {
    "id": "yes24-122963785",
@@ -2202,13 +2202,13 @@
     "180g"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2024-02-22",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 75,
-   "steady_rank": 14,
-   "in_new": false
+   "steady_rank": 14
   },
   {
    "id": "yes24-125138971",
@@ -2226,13 +2226,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2024-02-28",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 77,
-   "in_new": false
+   "steady_rank": 77
   },
   {
    "id": "yes24-123666022",
@@ -2253,13 +2253,13 @@
     "000장 한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2024-04-17",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 46,
-   "in_new": false
+   "steady_rank": 46
   },
   {
    "id": "yes24-123666020",
@@ -2280,13 +2280,13 @@
     "000장 한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2024-05-24",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 117,
-   "in_new": false
+   "steady_rank": 117
   },
   {
    "id": "yes24-127169821",
@@ -2306,13 +2306,13 @@
     "보드게임 삽입"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2024-06-19",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 66,
-   "in_new": false
+   "steady_rank": 66
   },
   {
    "id": "yes24-133846224",
@@ -2332,13 +2332,13 @@
     "180g"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2024-09-25",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 52,
-   "steady_rank": 4,
-   "in_new": false
+   "steady_rank": 4
   },
   {
    "id": "yes24-132552351",
@@ -2358,13 +2358,13 @@
     "한정반 / 게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2024-09-26",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 109,
-   "steady_rank": 63,
-   "in_new": false
+   "steady_rank": 63
   },
   {
    "id": "yes24-128221121",
@@ -2382,13 +2382,13 @@
    "imported": false,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2024-10-04",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 20,
-   "in_new": false
+   "steady_rank": 20
   },
   {
    "id": "yes24-135179740",
@@ -2406,13 +2406,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2024-10-18",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 108,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-133818822",
@@ -2430,13 +2430,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2024-12-13",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 56,
-   "in_new": false
+   "steady_rank": 56
   },
   {
    "id": "yes24-143391574",
@@ -2456,13 +2456,13 @@
     "180g"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-03-07",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 74,
-   "in_new": false
+   "steady_rank": 74
   },
   {
    "id": "yes24-143908921",
@@ -2482,13 +2482,13 @@
     "슬리브 자켓 + 포토 이너 슬리브 + 크레딧 포스터 / 재발매"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2025-03-24",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 116,
-   "in_new": false
+   "steady_rank": 116
   },
   {
    "id": "yes24-142764327",
@@ -2508,13 +2508,13 @@
     "180g / 500장 한정반 / 2025 리마스터링 / 재발매"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2025-03-25",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 42,
-   "in_new": false
+   "steady_rank": 42
   },
   {
    "id": "yes24-142763290",
@@ -2534,13 +2534,13 @@
     "45rpm / 가사지 / 트랙리스트 카드 / 포스터"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-04-08",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 60,
-   "in_new": false
+   "steady_rank": 60
   },
   {
    "id": "yes24-144076964",
@@ -2560,13 +2560,13 @@
     "180g / ★ 피치카토 수퍼소닉 ★"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-04-18",
    "genre": "클래식",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 106,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-142069599",
@@ -2587,13 +2587,13 @@
     "이는 교환/반품 사유가 아닙니다."
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-04-28",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 70,
-   "in_new": false
+   "steady_rank": 70
   },
   {
    "id": "yes24-142070003",
@@ -2613,13 +2613,13 @@
     "폴라로이드 2종 랜덤 / 가사지 / 재킷 갈라짐 손상이 있을 수 있으며 이는 교환/반품 사유가 아닙니다."
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-04-28",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 107,
-   "steady_rank": 9,
-   "in_new": false
+   "steady_rank": 9
   },
   {
    "id": "yes24-142070100",
@@ -2639,13 +2639,13 @@
     "폴라로이드 2종 랜덤 / 가사지 / 재킷 갈라짐 손상이 있을 수 있으며 이는 교환/반품 사유가 아닙니다."
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-04-28",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 19,
-   "in_new": false
+   "steady_rank": 19
   },
   {
    "id": "yes24-146122462",
@@ -2663,13 +2663,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-06-26",
    "genre": "클래식",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 73,
-   "in_new": false
+   "steady_rank": 73
   },
   {
    "id": "yes24-148126823",
@@ -2687,13 +2687,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-07-16",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 86,
-   "in_new": false
+   "steady_rank": 86
   },
   {
    "id": "yes24-148490720",
@@ -2713,13 +2713,13 @@
     "재킷 상단에 5cm 갈라짐이 있어 할인 판매 합니다."
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-07-18",
    "genre": "사운드트랙(OST)",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 90,
-   "in_new": false
+   "steady_rank": 90
   },
   {
    "id": "yes24-149617893",
@@ -2739,13 +2739,13 @@
     "게이트폴드 / 2p 포토 인서트 / 4p 가사지"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-07-24",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 67,
-   "in_new": false
+   "steady_rank": 67
   },
   {
    "id": "yes24-148490768",
@@ -2763,13 +2763,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-07-25",
    "genre": "사운드트랙(OST)",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 34,
-   "in_new": false
+   "steady_rank": 34
   },
   {
    "id": "yes24-150111118",
@@ -2789,13 +2789,13 @@
     "게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-08-12",
    "genre": "사운드트랙(OST)",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 10,
-   "in_new": false
+   "steady_rank": 10
   },
   {
    "id": "yes24-146899283",
@@ -2813,13 +2813,13 @@
    "imported": false,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-08-21",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 97,
-   "in_new": false
+   "steady_rank": 97
   },
   {
    "id": "yes24-147083594",
@@ -2837,13 +2837,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-08-27",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 81,
-   "in_new": false
+   "steady_rank": 81
   },
   {
    "id": "yes24-147858986",
@@ -2861,13 +2861,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-08-29",
    "genre": "클래식",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 105,
-   "steady_rank": 33,
-   "in_new": false
+   "steady_rank": 33
   },
   {
    "id": "yes24-152478707",
@@ -2887,13 +2887,13 @@
     "180g / 게이트폴드 / 16p 부클릿"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-09-04",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 119,
-   "in_new": false
+   "steady_rank": 119
   },
   {
    "id": "yes24-147283413",
@@ -2911,13 +2911,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-10-10",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 112,
-   "in_new": false
+   "steady_rank": 112
   },
   {
    "id": "yes24-152445149",
@@ -2935,13 +2935,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-10-16",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 96,
-   "in_new": false
+   "steady_rank": 96
   },
   {
    "id": "yes24-148376997",
@@ -2959,13 +2959,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-10-31",
    "genre": "사운드트랙(OST)",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 93,
-   "in_new": false
+   "steady_rank": 93
   },
   {
    "id": "yes24-161641158",
@@ -2983,13 +2983,13 @@
    "imported": false,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-11-03",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 15,
-   "in_new": false
+   "steady_rank": 15
   },
   {
    "id": "yes24-134602608",
@@ -3009,13 +3009,13 @@
     "재발매"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2025-11-05",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 13,
-   "steady_rank": 3,
-   "in_new": false
+   "steady_rank": 3
   },
   {
    "id": "yes24-162102232",
@@ -3035,13 +3035,13 @@
     "180g / 게이트폴드 / 한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-11-11",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 59,
-   "in_new": false
+   "steady_rank": 59
   },
   {
    "id": "yes24-167477787",
@@ -3061,13 +3061,13 @@
     "180g / 라이너 노트 / 합본 한정 패트 슬리브 패키징 + 한정 포스터"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2025-11-27",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 94,
-   "in_new": false
+   "steady_rank": 94
   },
   {
    "id": "yes24-159170740",
@@ -3087,13 +3087,13 @@
     "180g / 리마스터링"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2025-11-28",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 92,
-   "in_new": false
+   "steady_rank": 92
   },
   {
    "id": "yes24-167453916",
@@ -3113,13 +3113,13 @@
     "재발매 / 180g"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2025-12-05",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 100,
-   "in_new": false
+   "steady_rank": 100
   },
   {
    "id": "yes24-152498659",
@@ -3139,13 +3139,13 @@
     "게이트폴드 / 180g"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-12-09",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 83,
-   "in_new": false
+   "steady_rank": 83
   },
   {
    "id": "yes24-147344238",
@@ -3163,13 +3163,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2025-12-16",
    "genre": "JAZZ",
    "limited": true,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 24,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-172521195",
@@ -3189,13 +3189,13 @@
     "게이트폴드 / 180g / 8p 인서트"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-01-09",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 56,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-172521202",
@@ -3215,13 +3215,13 @@
     "게이트폴드 / 180g / 8p 인서트"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-01-09",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 40,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-172521211",
@@ -3241,13 +3241,13 @@
     "게이트폴드 / 180g / 8p 인서트"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-01-09",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 89,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-168227567",
@@ -3267,13 +3267,13 @@
     "북클릿 + 접지 포스터 + 미니 포스터 6종 / 재킷에 손상이 있는 경우 교환용 재킷을 함께 보내드립니다."
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-01-30",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 74,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-160386410",
@@ -3293,13 +3293,13 @@
     "EU 수입반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-02-06",
    "genre": "클래식",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 51,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-161350621",
@@ -3319,13 +3319,13 @@
     "45rpm"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-04-14",
    "genre": "사운드트랙(OST)",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 63,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-191013408",
@@ -3345,13 +3345,13 @@
     "180g / 2026 리마스터 / 최규성 라이너노트"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2026-06-17",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 33,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-183232319",
@@ -3369,13 +3369,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-07-17",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 104,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-189625648",
@@ -3393,13 +3393,13 @@
    "imported": false,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-08-03",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 48,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-195236086",
@@ -3419,13 +3419,13 @@
     "180g / 디지털 리마스터링"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2026-08-21",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 55,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-194635713",
@@ -3445,13 +3445,13 @@
     "180g / 게이트폴드 + Obi Strip / 크레딧 인서트 / 홀로그램 포스트카드 3ea"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-09-04",
    "genre": "사운드트랙(OST)",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 62,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-194635716",
@@ -3471,13 +3471,13 @@
     "180g / 게이트폴드 + Obi Strip / 크레딧 인서트 / 홀로그램 포스트카드 3ea"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-09-04",
    "genre": "사운드트랙(OST)",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 61,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-183233822",
@@ -3495,13 +3495,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-09-29",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 88,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-195806996",
@@ -3521,13 +3521,13 @@
     "500장 한정반 / 180g"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-10-08",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 102,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-198010963",
@@ -3545,11 +3545,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-09",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3571,11 +3571,11 @@
     "게이트폴드 / 45rpm"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-13",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3597,11 +3597,11 @@
     "Ritual Wine Vinyl"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-13",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3623,11 +3623,11 @@
     "160g / 33RPM / 이너슬리브"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-15",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3647,11 +3647,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-16",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3673,11 +3673,11 @@
     "인디스토어 에디션"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-16",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3697,11 +3697,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-16",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3723,11 +3723,11 @@
     "리마스터링"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-16",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3749,11 +3749,11 @@
     "리마스터링"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-16",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3775,11 +3775,11 @@
     "리마스터링"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-16",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3801,11 +3801,11 @@
     "리마스터링"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-16",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3827,11 +3827,11 @@
     "리마스터링"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-16",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3853,11 +3853,11 @@
     "2026 Deluxe Edition"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-16",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3879,11 +3879,11 @@
     "180g / 게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-20",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3903,11 +3903,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-20",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3929,11 +3929,11 @@
     "180g / One-Step Pressing / 한정반 / Pale Pink/Blush Vinyl"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-20",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3955,11 +3955,11 @@
     "180g / 게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-20",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -3981,11 +3981,11 @@
     "180g / Audiophile Vinyl Reissues"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-20",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -4007,11 +4007,11 @@
     "180g / 팁-온 자켓 / 리마스터링"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-20",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -4031,11 +4031,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-20",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -4055,11 +4055,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-20",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -4107,11 +4107,11 @@
     "180g / One-Step Pressing / 한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-20",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -4159,11 +4159,11 @@
     "180g / One-Step Pressing / 한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-20",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -4185,11 +4185,11 @@
     "180g / One-Step Pressing / 한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-20",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -4211,11 +4211,11 @@
     "180g / One-Step Pressing / 한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-20",
    "genre": "클래식",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -4237,11 +4237,11 @@
     "180g / One-Step Pressing / 한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-20",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -4263,11 +4263,11 @@
     "일반반 / 게이트폴드 / 접지포스터 / 포스터 / 스티커 3종"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-21",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -4533,11 +4533,11 @@
     "게이트폴드 / 45rpm / 180g"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-23",
    "genre": "클래식",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -4636,11 +4636,11 @@
     "000장 한정반 / 180g Heavyweight Vinyl"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-26",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -4942,13 +4942,13 @@
     "Mono"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-10-28",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 87,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-199459263",
@@ -4990,13 +4990,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-10-28",
    "genre": "클래식",
    "limited": true,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 103,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-199257454",
@@ -5088,11 +5088,11 @@
     "한정반 / 180g"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-28",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": 99,
    "steady_rank": null
   },
@@ -5138,13 +5138,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-10-28",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 86,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-199525130",
@@ -5236,11 +5236,11 @@
     "180g / 싱글 자켓 / 4p 인서트"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-29",
    "genre": "가요",
    "limited": true,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -5360,11 +5360,11 @@
     "게이트폴드 / 45rpm / 180g"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-10-30",
    "genre": "클래식",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -5486,11 +5486,11 @@
     "포토카드 3종 / 접지 포스터"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-11-02",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -6162,11 +6162,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-11-06",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -6186,11 +6186,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-11-06",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -8714,13 +8714,13 @@
     "넘버링 한정반 / 게이트폴드 / 180g Virgin Vinyl"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-11-18",
    "genre": "클래식",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 100,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-200831332",
@@ -9406,11 +9406,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-11-20",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": 39,
    "steady_rank": null
   },
@@ -10436,7 +10436,7 @@
    "url": "https://www.yes24.com/product/goods/198292357",
    "image": "https://image.yes24.com/goods/198292357/L",
    "title": "Eric Alexander Quartet (에릭 알렉산더 쿼텟) - Gentle Ballads Ⅳ : Lazy Afternoon [2LP]",
-   "artist": "Joe Farnsworth, John Webber, Mike Ledonne, Eric Alexander",
+   "artist": "John Webber, Mike Ledonne, Eric Alexander, Joe Farnsworth",
    "label": "Venus Records",
    "release_month": "2026년 11월",
    "price": 123500,
@@ -10448,11 +10448,11 @@
     "180g / Hyper Magnum Sound / 1회 제작 한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-11-25",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -10550,11 +10550,11 @@
     "180g / Hyper Magnum Sound / 한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-11-25",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -10778,11 +10778,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-11-26",
    "genre": "클래식",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -10902,13 +10902,13 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-11-26",
    "genre": "클래식",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 101,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-201107280",
@@ -11082,13 +11082,13 @@
     "180g / 게이트폴드 / Reissue Ver."
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2026-11-26",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 36,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-202442576",
@@ -11934,11 +11934,11 @@
     "180g / One-Step Pressing / 한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-11-27",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -12316,11 +12316,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-11-27",
    "genre": "클래식",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -12468,11 +12468,11 @@
     "재킷에 전반적으로 2~3cm 주름이 있습니다."
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-11-27",
    "genre": "클래식",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -12518,13 +12518,13 @@
     "이너 슬리브 + 접지 포스터 + 포토카드 2종 랜덤"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-11-30",
    "genre": "가요",
    "limited": true,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 16,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-197652449",
@@ -12544,13 +12544,13 @@
     "리릭북 + 엽서 3종"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-12-01",
    "genre": "가요",
    "limited": true,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 73,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-200665243",
@@ -12800,13 +12800,13 @@
     "게이트폴드 / 일러스트 아트북"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2026-12-02",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 47,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-201063698",
@@ -12926,11 +12926,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-12-04",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -14936,11 +14936,11 @@
    "imported": false,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-12-15",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -14960,11 +14960,11 @@
    "imported": false,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-12-15",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -14984,11 +14984,11 @@
    "imported": false,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-12-15",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -15008,11 +15008,11 @@
    "imported": false,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-12-15",
    "genre": "가요",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -16300,11 +16300,11 @@
     "게이트폴드 / 리마스터링"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-12-22",
    "genre": "JAZZ",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": 14,
    "steady_rank": null
   },
@@ -16584,11 +16584,11 @@
     "블랙 디스크"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-12-31",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -16988,11 +16988,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2026-12-31",
    "genre": "사운드트랙(OST)",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": 60,
    "steady_rank": null
   },
@@ -17270,11 +17270,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2027-01-18",
    "genre": "클래식",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -17294,11 +17294,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2027-01-18",
    "genre": "클래식",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -17422,11 +17422,11 @@
     "디럭스 에디션 / 넘버링 한정반"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
-   "in_new": true,
    "release_date": "2027-01-22",
    "genre": "클래식",
    "limited": true,
+   "first_seen": "2026-12-10",
+   "in_new": true,
    "best_rank": 44,
    "steady_rank": null
   },
@@ -17980,13 +17980,13 @@
     "180g / 게이트폴드 / 재발매"
    ],
    "reissue_hint": true,
-   "first_seen": "2026-12-10",
    "release_date": "2027-04-07",
    "genre": "사운드트랙(OST)",
    "limited": true,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 90,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-199836337",
@@ -18082,13 +18082,13 @@
     "180g / 게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "release_date": "2027-06-10",
    "genre": "사운드트랙(OST)",
    "limited": true,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 111,
-   "steady_rank": null,
-   "in_new": false
+   "steady_rank": null
   },
   {
    "id": "yes24-201103463",
@@ -18130,11 +18130,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 57,
-   "steady_rank": 25,
-   "in_new": false
+   "steady_rank": 25
   },
   {
    "id": "yes24-199913081",
@@ -18334,11 +18334,11 @@
     "Special Edition"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 45,
-   "steady_rank": 8,
-   "in_new": false
+   "steady_rank": 8
   },
   {
    "id": "yes24-202806229",
@@ -18426,11 +18426,11 @@
     "게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 115,
-   "in_new": false
+   "steady_rank": 115
   },
   {
    "id": "yes24-201044475",
@@ -18520,9 +18520,9 @@
     "포스터 삽입"
    ],
    "reissue_hint": false,
+   "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "limited": false,
    "best_rank": null,
    "steady_rank": null
   },
@@ -18542,11 +18542,11 @@
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": 113,
-   "steady_rank": 16,
-   "in_new": false
+   "steady_rank": 16
   },
   {
    "id": "yes24-64430849",
@@ -18566,11 +18566,11 @@
     "게이트폴드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-10",
    "limited": false,
+   "first_seen": "2026-12-10",
+   "in_new": false,
    "best_rank": null,
-   "steady_rank": 114,
-   "in_new": false
+   "steady_rank": 114
   },
   {
    "id": "yes24-200829011",
