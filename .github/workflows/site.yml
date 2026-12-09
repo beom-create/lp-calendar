@@ -1,0 +1,59 @@
+name: 수집 및 배포
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 21 * * *" # 매일 06:00 (한국 시간)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      # 예약 실행·수동 실행일 때만 새로 수집한다. (코드 푸시 때는 기존 데이터로 배포)
+      # 수집이 실패해도 기존 데이터로 배포는 계속한다. 화면의 "마지막 업데이트"로 확인할 수 있다.
+      - name: 예스24 LP 목록 수집
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python3 scraper/collect.py
+
+      - name: 바뀐 데이터 저장
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/releases.json
+          git diff --cached --quiet || git commit -m "데이터 갱신"
+          git push
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

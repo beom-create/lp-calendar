@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LP 발매 캘린더</title>
+<meta name="description" content="국내에서 예약·발매되는 LP(바이닐)를 날짜별로 한눈에.">
+<style>
+:root {
+  --bg: #f6f3ee; --card: #ffffff; --ink: #1c1a17; --sub: #6b655c; --line: #e3ddd2;
+  --accent: #c8402b; --accent-ink: #ffffff; --chip: #ebe6dc;
+  --ok: #1f7a4d; --warn: #a2620a; --muted: #8a8378;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151413; --card: #1f1d1b; --ink: #f1ede6; --sub: #a9a297; --line: #33302c;
+    --accent: #ff6b52; --accent-ink: #1a0b08; --chip: #2a2825;
+    --ok: #5fcf95; --warn: #e6a94a; --muted: #7d776d;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  line-height: 1.45; -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+
+header.top { padding: 28px 0 14px; }
+header.top h1 { margin: 0; font-size: 26px; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; }
+.disc {
+  width: 28px; height: 28px; border-radius: 50%; flex: none;
+  background: radial-gradient(circle, var(--accent) 0 22%, #111 23% 27%, #2a2a2a 28% 100%);
+  box-shadow: 0 0 0 1px var(--line);
+}
+header.top p { margin: 6px 0 0; color: var(--sub); font-size: 14px; }
+
+.controls {
+  position: sticky; top: 0; z-index: 5; background: var(--bg);
+  padding: 10px 0; border-bottom: 1px solid var(--line);
+}
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.row + .row { margin-top: 8px; }
+.seg[hidden] { display: none; }
+.seg { max-width: 100%; overflow-x: auto; scrollbar-width: none; display: inline-flex; background: var(--chip); border-radius: 10px; padding: 3px; }
+.seg button, .chip {
+  font: inherit; font-size: 14px; border: 0; cursor: pointer; color: var(--sub);
+  background: transparent; padding: 6px 12px; border-radius: 8px; white-space: nowrap;
+}
+.seg button[aria-pressed="true"] { background: var(--card); color: var(--ink); font-weight: 600; box-shadow: 0 1px 2px rgba(0,0,0,.12); }
+.chip { background: var(--chip); border-radius: 999px; }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); font-weight: 600; }
+.chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+input[type="search"] {
+  font: inherit; font-size: 14px; flex: 1 1 180px; min-width: 0; padding: 8px 12px;
+  border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--ink);
+}
+label.check { font-size: 14px; color: var(--sub); display: inline-flex; gap: 6px; align-items: center; cursor: pointer; white-space: nowrap; }
+
+.count { color: var(--sub); font-size: 13px; margin: 14px 0 0; }
+section.day { margin-top: 22px; }
+section.day h2 {
+  margin: 0 0 10px; font-size: 17px; display: flex; align-items: baseline; gap: 8px;
+  padding-bottom: 6px; border-bottom: 2px solid var(--ink);
+}
+section.day h2 small { font-weight: 500; font-size: 13px; color: var(--sub); }
+section.day h2 .dday { margin-left: auto; font-size: 13px; color: var(--accent); font-weight: 700; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+a.item {
+  display: flex; gap: 12px; background: var(--card); border: 1px solid var(--line);
+  border-radius: 12px; padding: 10px; transition: transform .12s, border-color .12s;
+}
+a.item:hover { transform: translateY(-2px); border-color: var(--accent); }
+.cover { width: 92px; height: 92px; flex: none; border-radius: 6px; background: var(--chip); object-fit: cover; }
+.info { min-width: 0; flex: 1; display: flex; flex-direction: column; }
+.title { font-size: 14px; font-weight: 600; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.meta { font-size: 12.5px; color: var(--sub); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 2px; }
+.rank { color: var(--accent); }
+.badges { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.b { font-size: 11px; padding: 1px 6px; border-radius: 4px; border: 1px solid var(--line); color: var(--sub); }
+.b.pre { color: var(--accent); border-color: var(--accent); }
+.b.on { color: var(--ok); border-color: var(--ok); }
+.b.out { color: var(--muted); text-decoration: line-through; }
+.b.lim { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.b.new { color: var(--warn); border-color: var(--warn); }
+.bottom { margin-top: auto; padding-top: 6px; display: flex; align-items: baseline; gap: 6px; font-size: 13px; }
+.price { font-weight: 700; }
+.store { margin-left: auto; color: var(--sub); font-size: 12px; }
+
+.empty { text-align: center; color: var(--sub); padding: 60px 0; }
+footer { margin: 40px 0 30px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--sub); font-size: 12.5px; }
+footer p { margin: 4px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1><span class="disc" aria-hidden="true"></span>LP 발매 캘린더</h1>
+    <p>예약 중이거나 곧 나오는 LP를 발매일 순으로 모았어요. <span id="updated"></span></p>
+  </header>
+
+  <div class="controls">
+    <div class="row">
+      <div class="seg" role="group" aria-label="보기">
+        <button data-view="upcoming" aria-pressed="true">발매 예정</button>
+        <button data-view="recent" aria-pressed="false">최근 발매</button>
+        <button data-view="all" aria-pressed="false">전체</button>
+        <button data-view="best" aria-pressed="false">베스트셀러</button>
+        <button data-view="steady" aria-pressed="false">스테디셀러</button>
+      </div>
+      <div class="seg" role="group" aria-label="국내/수입">
+        <button data-origin="domestic" aria-pressed="true">국내반</button>
+        <button data-origin="import" aria-pressed="false">수입반</button>
+        <button data-origin="all" aria-pressed="false">전체</button>
+      </div>
+      <div class="seg" role="group" aria-label="정렬">
+        <button data-sort="date" aria-pressed="true">발매일순</button>
+        <button data-sort="popular" aria-pressed="false">인기순</button>
+      </div>
+      <label class="check"><input type="checkbox" id="buyable"> 구매 가능만</label>
+      <input type="search" id="q" placeholder="아티스트, 앨범, 레이블 검색" aria-label="검색">
+    </div>
+    <div class="row"><div class="chips" id="genres" role="group" aria-label="장르"></div></div>
+  </div>
+
+  <p class="count" id="count"></p>
+  <main id="list"></main>
+
+  <footer>
+    <p>상품 정보·이미지 출처: YES24. 카드를 누르면 판매처 상품 페이지로 이동합니다.</p>
+    <p>가격과 재고는 수집 시점 기준이라 실제와 다를 수 있어요. 구매 전에 판매처에서 꼭 확인하세요.</p>
+  </footer>
+</div>
+
+<script>
+const state = { view: "upcoming", origin: "domestic", sort: "date", genre: "전체", q: "", buyable: false };
+let DATA = { items: [] };
+
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const todayStr = () => {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+};
+const DAYS = ["일", "월", "화", "수", "목", "금", "토"];
+
+function dayLabel(iso) {
+  const [y, m, d] = iso.split("-").map(Number);
+  const date = new Date(y, m - 1, d);
+  const diff = Math.round((date - new Date(new Date().setHours(0, 0, 0, 0))) / 86400000);
+  const dday = diff === 0 ? "오늘" : diff > 0 ? `D-${diff}` : `${-diff}일 전`;
+  const year = y !== new Date().getFullYear() ? `${y}년 ` : "";
+  return { text: `${year}${m}월 ${d}일`, dow: DAYS[date.getDay()] + "요일", dday };
+}
+
+function filtered() {
+  const today = todayStr();
+  const q = state.q.trim().toLowerCase();
+  return DATA.items.filter((it) => {
+    const date = it.release_date;
+    if (state.view === "upcoming" && date && date < today) return false;
+    // 최근 발매 = 지난 90일 안에 나온 것 (오래된 스테디셀러가 섞이지 않게)
+    if (state.view === "recent" && (!date || date >= today || date < DATA.recentSince)) return false;
+    if (state.view === "best" && !it.best_rank) return false;
+    if (state.view === "steady" && !it.steady_rank) return false;
+    if (state.origin === "domestic" && it.imported) return false;
+    if (state.origin === "import" && !it.imported) return false;
+    if (state.genre !== "전체" && (it.genre || "기타") !== state.genre) return false;
+    if (state.buyable && !["예약판매", "판매중"].includes(it.status)) return false;
+    if (q && !`${it.title} ${it.artist} ${it.label}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+}
+
+function card(it, rank) {
+  // 인기순 보기에서는 날짜별 묶음이 없으므로 순위와 발매일을 카드에 적는다.
+  let when = "";
+  if (rank) {
+    const l = it.release_date ? dayLabel(it.release_date) : null;
+    when = `<div class="meta"><b class="rank">${rank}위</b> · ${l ? `${l.text} 발매 (${l.dday})` : `발매일 미정 ${esc(it.release_month || "")}`} · 판매지수 ${(it.sales_index || 0).toLocaleString("ko-KR")}</div>`;
+  }
+  const statusClass = it.status === "예약판매" ? "pre" : it.status === "판매중" ? "on" : "out";
+  const badges = [`<span class="b ${statusClass}">${esc(it.status)}</span>`];
+  if (it.limited) badges.push('<span class="b lim">한정</span>');
+  if (it.reissue_hint) badges.push('<span class="b">재발매·리마스터</span>');
+  if (it.in_new !== false && it.first_seen && it.first_seen >= DATA.newSince) badges.push('<span class="b new">새로 등록</span>');
+  if (it.imported) badges.push('<span class="b">수입</span>');
+  const sale = it.list_price && it.price && it.list_price > it.price
+    ? `<span class="meta" style="margin:0">${Math.round((1 - it.price / it.list_price) * 100)}%↓</span>` : "";
+  return `<a class="item" href="${esc(it.url)}" target="_blank" rel="noopener">
+    <img class="cover" src="${esc(it.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">
+    <div class="info">
+      <div class="title">${esc(it.title)}</div>
+      <div class="meta">${esc([it.artist, it.label].filter(Boolean).join(" · "))}</div>
+      ${when}
+      <div class="badges">${badges.join("")}</div>
+      <div class="bottom"><span class="price">${it.price ? it.price.toLocaleString("ko-KR") + "원" : "가격 미정"}</span>${sale}<span class="store">${esc(it.store)} ↗</span></div>
+    </div></a>`;
+}
+
+function render() {
+  const items = filtered();
+  const rankKey = { best: "best_rank", steady: "steady_rank" }[state.view];
+  document.querySelector('[aria-label="정렬"]').hidden = !!rankKey; // 순위 보기에서는 정렬이 의미 없음
+  if (rankKey) {
+    const ranked = [...items].sort((a, b) => a[rankKey] - b[rankKey]);
+    $("#count").textContent = `${items.length}개 · 예스24 LP ${state.view === "best" ? "베스트셀러" : "스테디셀러"} 순위`;
+    $("#list").innerHTML = ranked.length
+      ? `<section class="day"><div class="grid">${ranked.map((it) => card(it, it[rankKey])).join("")}</div></section>`
+      : '<p class="empty">조건에 맞는 음반이 없어요. 필터를 바꿔 보세요.</p>';
+    return;
+  }
+  if (state.sort === "popular") {
+    const ranked = [...items].sort((a, b) => (b.sales_index || 0) - (a.sales_index || 0));
+    $("#count").textContent = `${items.length}개 · 예스24 판매지수 높은 순`;
+    $("#list").innerHTML = ranked.length
+      ? `<section class="day"><div class="grid">${ranked.map((it, i) => card(it, i + 1)).join("")}</div></section>`
+      : '<p class="empty">조건에 맞는 음반이 없어요. 필터를 바꿔 보세요.</p>';
+    return;
+  }
+  const groups = new Map();
+  for (const it of items) {
+    const key = it.release_date || "미정";
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(it);
+  }
+  let keys = [...groups.keys()].sort();
+  // 최근 발매·전체 보기는 최신 발매일이 위로 오게 하고, 발매일 미정은 맨 아래에 둔다.
+  if (state.view !== "upcoming") keys = [...keys.filter((k) => k !== "미정").reverse(), ...keys.filter((k) => k === "미정")];
+
+  $("#count").textContent = `${items.length}개`;
+  $("#list").innerHTML = keys.length ? keys.map((key) => {
+    const list = groups.get(key);
+    const head = key === "미정"
+      ? `<h2>발매일 미정 <small>${esc(list[0].release_month || "")}</small></h2>`
+      : (() => { const l = dayLabel(key); return `<h2>${l.text} <small>${l.dow}</small><span class="dday">${l.dday}</span></h2>`; })();
+    return `<section class="day">${head}<div class="grid">${list.map((it) => card(it)).join("")}</div></section>`;
+  }).join("") : '<p class="empty">조건에 맞는 음반이 없어요. 필터를 바꿔 보세요.</p>';
+}
+
+function renderGenres() {
+  const counts = {};
+  for (const it of DATA.items) counts[it.genre || "기타"] = (counts[it.genre || "기타"] || 0) + 1;
+  const names = ["전체", ...Object.keys(counts).sort((a, b) => counts[b] - counts[a])];
+  $("#genres").innerHTML = names.map((g) =>
+    `<button class="chip" data-genre="${esc(g)}" aria-pressed="${g === state.genre}">${esc(g)}</button>`).join("");
+}
+
+function bindGroup(attr, key) {
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest(`button[data-${attr}]`);
+    if (!btn) return;
+    state[key] = btn.dataset[attr];
+    btn.parentElement.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b === btn));
+    render();
+  });
+}
+bindGroup("view", "view");
+bindGroup("origin", "origin");
+bindGroup("sort", "sort");
+bindGroup("genre", "genre");
+$("#q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
+$("#buyable").addEventListener("change", (e) => { state.buyable = e.target.checked; render(); });
+
+fetch("data/releases.json", { cache: "no-store" })
+  .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then((data) => {
+    DATA = data;
+    // 최근 3일 안에 처음 수집된 상품에 "새로 등록" 표시
+    const d = new Date(); d.setDate(d.getDate() - 3);
+    DATA.newSince = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    const r = new Date(); r.setDate(r.getDate() - 90);
+    DATA.recentSince = `${r.getFullYear()}-${String(r.getMonth() + 1).padStart(2, "0")}-${String(r.getDate()).padStart(2, "0")}`;
+    $("#updated").textContent = `마지막 업데이트 ${data.updated_at}`;
+    renderGenres();
+    render();
+  })
+  .catch(() => { $("#list").innerHTML = '<p class="empty">데이터를 불러오지 못했어요. 먼저 <code>python3 scraper/collect.py</code> 를 실행해 주세요.</p>'; });
+</script>
+</body>
+</html>
