@@ -43,6 +43,16 @@ jobs:
           git diff --cached --quiet || git commit -m "데이터 갱신"
           git push
 
+      # 이번 주(월~일) 발매 카드를 매번 새로 만들어 사이트의 /cards/ 에 싣는다.
+      # 월요일 아침 실행부터 새 주의 카드로 바뀐다. 실패해도 사이트 배포는 계속한다.
+      - name: 인스타그램용 주간 카드 만들기
+        continue-on-error: true
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra
+          python3 social/make_cards.py --out site/cards
+          python3 social/make_cards.py --out site/cards --light
+
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

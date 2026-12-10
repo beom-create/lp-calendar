@@ -14,6 +14,7 @@ import argparse
 import html
 import json
 import re
+import shutil
 import subprocess
 import sys
 from datetime import date, datetime, timedelta, timezone
@@ -22,7 +23,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "data" / "releases.json"
 OUT = ROOT / "social" / "out"
-CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+MAC_CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+CHROME = MAC_CHROME if Path(MAC_CHROME).exists() else (shutil.which("google-chrome") or shutil.which("chromium") or MAC_CHROME)
+SANDBOX = [] if sys.platform == "darwin" else ["--no-sandbox"]  # 리눅스(자동 실행 환경)에서 필요
 KST = timezone(timedelta(hours=9))
 DOW = "월화수목금토일"
 PER_CARD = 4
@@ -45,7 +48,7 @@ CSS = """
 html, body { width: 1080px; height: 1350px; }
 body {
   background: var(--bg); color: var(--ink); padding: 56px 64px 48px;
-  font-family: "Apple SD Gothic Neo", sans-serif;
+  font-family: "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif;
   display: flex; flex-direction: column; -webkit-font-smoothing: antialiased;
 }
 .brand { display: flex; justify-content: space-between; align-items: baseline;
@@ -128,7 +131,7 @@ def page(body, label, covers, theme="dark", font="serif"):
     if TITLE_FONTS.get(font):
         name, query, tweak, sizes = TITLE_FONTS[font]
         link = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=%s&display=block">' % query
-        extra = 'h1, h2 { font-family: "%s", "Apple SD Gothic Neo", sans-serif; %s } h2 small, h2 i { font-family: "Apple SD Gothic Neo", sans-serif; } %s' % (name, tweak, sizes)
+        extra = 'h1, h2 { font-family: "%s", "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif; %s } h2 small, h2 i { font-family: "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif; } %s' % (name, tweak, sizes)
     return """<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">%s<style>:root { %s }%s%s</style></head><body>
 <div class="brand"><span>LP 발매 캘린더</span><span>%s</span></div>
 %s
@@ -141,6 +144,7 @@ def main():
     ap.add_argument("--date", help="이 날짜가 속한 주 (YYYY-MM-DD, 기본: 오늘)")
     ap.add_argument("--no-covers", action="store_true", help="앨범 커버 이미지를 쓰지 않는다")
     ap.add_argument("--light", action="store_true", help="밝은 배경으로 만든다")
+    ap.add_argument("--out", help="이 폴더에 바로 저장하고 미리보기 index.html 도 만든다 (기본: social/out/<주 시작일>)")
     ap.add_argument("--title-font", choices=sorted(TITLE_FONTS), default="serif", help="제목 글꼴")
     args = ap.parse_args()
     covers = not args.no_covers
@@ -181,7 +185,7 @@ def main():
     section("국내반", "%d장" % len(domestic), domestic)
     section("수입반 주목", "%d장 중 %d장" % (len(imported), len(picks)), picks)
 
-    out = OUT / start.isoformat()
+    out = Path(args.out).resolve() if args.out else OUT / start.isoformat()
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob("[0-9][0-9]%s.png" % suffix):
         old.unlink()
@@ -189,7 +193,7 @@ def main():
         src = out / ("%02d.html" % n)
         png = out / ("%02d%s.png" % (n, suffix))
         src.write_text(doc, encoding="utf-8")
-        subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars",
+        subprocess.run([CHROME, *SANDBOX, "--headless=new", "--disable-gpu", "--hide-scrollbars",
                         "--window-size=1080,1350", "--force-device-scale-factor=1",
                         "--virtual-time-budget=8000", "--screenshot=%s" % png, src.as_uri()],
                        check=True, capture_output=True, timeout=90)
@@ -205,6 +209,22 @@ def main():
               "", "#LP #바이닐 #vinyl #LP발매 #신보 #레코드 #턴테이블 #LP수집"]
     (out / "caption.txt").write_text("\n".join(lines), encoding="utf-8")
     print("만듦:", out / "caption.txt")
+
+    if args.out:  # 폰에서 열어 이미지를 저장하고 캡션을 복사할 수 있는 미리보기 페이지
+        def imgs(names):
+            return "".join('<a href="%s" download><img src="%s" alt=""></a>' % (n, n) for n in names)
+        dark = sorted(f.name for f in out.glob("[0-9][0-9].png"))
+        light = sorted(f.name for f in out.glob("[0-9][0-9]-light.png"))
+        (out / "index.html").write_text("""<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>이번 주 발매 LP 카드 (%s)</title>
+<style>body{font-family:-apple-system,sans-serif;max-width:900px;margin:0 auto;padding:20px;line-height:1.5}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}img{width:100%%;display:block}
+pre{white-space:pre-wrap;background:#f1f1f1;color:#111;padding:14px;border-radius:6px;font:inherit}</style></head><body>
+<h1>이번 주 발매 LP 카드</h1><p>%s · 이미지를 길게 눌러 저장하세요.</p>
+<h2>밝은 배경</h2><div class="g">%s</div><h2>어두운 배경</h2><div class="g">%s</div>
+<h2>캡션</h2><pre>%s</pre></body></html>""" % (label, long_label, imgs(light), imgs(dark), esc("\n".join(lines))), encoding="utf-8")
+        print("만듦:", out / "index.html")
 
 
 if __name__ == "__main__":
