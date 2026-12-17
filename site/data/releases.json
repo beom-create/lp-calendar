@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 18:25",
+ "updated_at": "2026-12-17 10:41",
  "source": "YES24 LP(Vinyl) 전문관 신상품·베스트셀러·스테디셀러",
  "items": [
   {
@@ -13,7 +13,7 @@
    "release_month": "2006년 09월",
    "price": 48100,
    "list_price": 59300,
-   "sales_index": 2484,
+   "sales_index": 2586,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -23,8 +23,8 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": null,
-   "steady_rank": 30
+   "best_rank": 87,
+   "steady_rank": 29
   },
   {
    "id": "yes24-201268790",
@@ -63,7 +63,7 @@
    "release_month": "2011년 03월",
    "price": 40800,
    "list_price": 50300,
-   "sales_index": 1554,
+   "sales_index": 1590,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -74,7 +74,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 53
+   "steady_rank": 52
   },
   {
    "id": "yes24-13160167",
@@ -137,7 +137,7 @@
    "release_month": "2014년 10월",
    "price": 52000,
    "list_price": 64100,
-   "sales_index": 1428,
+   "sales_index": 1548,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -147,8 +147,8 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 36,
-   "steady_rank": 57
+   "best_rank": 30,
+   "steady_rank": 54
   },
   {
    "id": "yes24-15172263",
@@ -187,7 +187,7 @@
    "release_month": "2014년 11월",
    "price": 51600,
    "list_price": 63700,
-   "sales_index": 1152,
+   "sales_index": 1122,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -200,7 +200,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 84
+   "steady_rank": 85
   },
   {
    "id": "yes24-200730201",
@@ -278,7 +278,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 28
+   "steady_rank": 27
   },
   {
    "id": "yes24-19677021",
@@ -291,7 +291,7 @@
    "release_month": "2015년 08월",
    "price": 67500,
    "list_price": 83300,
-   "sales_index": 942,
+   "sales_index": 924,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -304,7 +304,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 106
+   "steady_rank": 107
   },
   {
    "id": "yes24-22493354",
@@ -317,8 +317,8 @@
    "release_month": "2015년 10월",
    "price": 37900,
    "list_price": 46700,
-   "sales_index": 13989,
-   "status": "판매중",
+   "sales_index": 14406,
+   "status": "일시품절",
    "imported": true,
    "features": [],
    "reissue_hint": false,
@@ -327,7 +327,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 13,
+   "best_rank": 11,
    "steady_rank": 2
   },
   {
@@ -341,7 +341,7 @@
    "release_month": "2015년 11월",
    "price": 31500,
    "list_price": 38800,
-   "sales_index": 4410,
+   "sales_index": 4404,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -353,8 +353,8 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 80,
-   "steady_rank": 13
+   "best_rank": 59,
+   "steady_rank": 12
   },
   {
    "id": "yes24-22923497",
@@ -417,7 +417,7 @@
    "release_month": "2015년 12월",
    "price": 31500,
    "list_price": 38800,
-   "sales_index": 936,
+   "sales_index": 948,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -430,7 +430,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 107
+   "steady_rank": 105
   },
   {
    "id": "yes24-24752582",
@@ -443,7 +443,7 @@
    "release_month": "2016년 03월",
    "price": 34300,
    "list_price": 42300,
-   "sales_index": 1032,
+   "sales_index": 1152,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -456,7 +456,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 92
+   "steady_rank": 84
   },
   {
    "id": "yes24-26031358",
@@ -482,7 +482,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 115
+   "steady_rank": 114
   },
   {
    "id": "yes24-27135832",
@@ -495,7 +495,7 @@
    "release_month": "2016년 05월",
    "price": 31500,
    "list_price": 38800,
-   "sales_index": 4866,
+   "sales_index": 4878,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -508,7 +508,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 12
+   "steady_rank": 11
   },
   {
    "id": "yes24-27135841",
@@ -521,7 +521,7 @@
    "release_month": "2016년 05월",
    "price": 31500,
    "list_price": 38800,
-   "sales_index": 4272,
+   "sales_index": 4332,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -534,7 +534,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 14
+   "steady_rank": 13
   },
   {
    "id": "yes24-27135831",
@@ -547,7 +547,7 @@
    "release_month": "2016년 05월",
    "price": 40500,
    "list_price": 50000,
-   "sales_index": 9312,
+   "sales_index": 9360,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -583,7 +583,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 21,
+   "best_rank": 18,
    "steady_rank": 1
   },
   {
@@ -597,7 +597,7 @@
    "release_month": "2016년 07월",
    "price": 47500,
    "list_price": 58600,
-   "sales_index": 1710,
+   "sales_index": 1638,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -608,7 +608,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 50
+   "steady_rank": 51
   },
   {
    "id": "yes24-29429565",
@@ -621,7 +621,7 @@
    "release_month": "2016년 07월",
    "price": 47500,
    "list_price": 58600,
-   "sales_index": 2742,
+   "sales_index": 2724,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -647,7 +647,7 @@
    "release_month": "2016년 10월",
    "price": 48100,
    "list_price": 59300,
-   "sales_index": 876,
+   "sales_index": 816,
    "status": "일시품절",
    "imported": true,
    "features": [
@@ -659,8 +659,8 @@
    "limited": false,
    "first_seen": "2026-12-13",
    "in_new": false,
-   "best_rank": 96,
-   "steady_rank": 118
+   "best_rank": 86,
+   "steady_rank": null
   },
   {
    "id": "yes24-33152451",
@@ -673,7 +673,7 @@
    "release_month": "2016년 11월",
    "price": 31500,
    "list_price": 38800,
-   "sales_index": 1326,
+   "sales_index": 1308,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -686,7 +686,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 63
+   "steady_rank": 68
   },
   {
    "id": "yes24-32972296",
@@ -709,8 +709,8 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 120,
-   "steady_rank": 55
+   "best_rank": 111,
+   "steady_rank": 58
   },
   {
    "id": "yes24-36552023",
@@ -723,7 +723,7 @@
    "release_month": "2017년 03월",
    "price": 63500,
    "list_price": 78300,
-   "sales_index": 882,
+   "sales_index": 912,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -736,7 +736,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": null
+   "steady_rank": 109
   },
   {
    "id": "yes24-35879057",
@@ -773,7 +773,7 @@
    "release_month": "2017년 05월",
    "price": 35800,
    "list_price": 44100,
-   "sales_index": 1872,
+   "sales_index": 1842,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -785,8 +785,8 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 118,
-   "steady_rank": 44
+   "best_rank": 110,
+   "steady_rank": 45
   },
   {
    "id": "yes24-42720349",
@@ -799,7 +799,7 @@
    "release_month": "2017년 06월",
    "price": 59100,
    "list_price": 72900,
-   "sales_index": 2880,
+   "sales_index": 2832,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -811,8 +811,8 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 78,
-   "steady_rank": 24
+   "best_rank": 109,
+   "steady_rank": 23
   },
   {
    "id": "yes24-41048495",
@@ -825,7 +825,7 @@
    "release_month": "2017년 07월",
    "price": 59800,
    "list_price": 73800,
-   "sales_index": 1068,
+   "sales_index": 1038,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -837,8 +837,8 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 79,
-   "steady_rank": 87
+   "best_rank": 85,
+   "steady_rank": 88
   },
   {
    "id": "yes24-56746754",
@@ -851,7 +851,7 @@
    "release_month": "2017년 11월",
    "price": 32500,
    "list_price": 40100,
-   "sales_index": 2274,
+   "sales_index": 2316,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -863,8 +863,8 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 77,
-   "steady_rank": 36
+   "best_rank": 71,
+   "steady_rank": 35
   },
   {
    "id": "yes24-56746759",
@@ -877,7 +877,7 @@
    "release_month": "2017년 11월",
    "price": 34500,
    "list_price": 42500,
-   "sales_index": 1416,
+   "sales_index": 1386,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -903,7 +903,7 @@
    "release_month": "2018년 05월",
    "price": 45500,
    "list_price": 56200,
-   "sales_index": 1476,
+   "sales_index": 1506,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -914,7 +914,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 54
+   "steady_rank": 55
   },
   {
    "id": "yes24-60672129",
@@ -927,7 +927,7 @@
    "release_month": "2018년 05월",
    "price": 30700,
    "list_price": 37900,
-   "sales_index": 2946,
+   "sales_index": 2910,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -938,7 +938,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 22
+   "steady_rank": 21
   },
   {
    "id": "yes24-60020073",
@@ -964,7 +964,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 103
+   "steady_rank": null
   },
   {
    "id": "yes24-60020125",
@@ -977,7 +977,7 @@
    "release_month": "2018년 05월",
    "price": 40300,
    "list_price": 49700,
-   "sales_index": 1236,
+   "sales_index": 1188,
    "status": "일시품절",
    "imported": true,
    "features": [
@@ -990,7 +990,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 76
+   "steady_rank": 79
   },
   {
    "id": "yes24-58268412",
@@ -1038,7 +1038,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 56
+   "steady_rank": 59
   },
   {
    "id": "yes24-200730407",
@@ -1089,7 +1089,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 76,
+   "best_rank": 70,
    "steady_rank": 47
   },
   {
@@ -1113,7 +1113,7 @@
    "limited": false,
    "first_seen": "2026-12-13",
    "in_new": false,
-   "best_rank": 117,
+   "best_rank": 107,
    "steady_rank": null
   },
   {
@@ -1127,7 +1127,7 @@
    "release_month": "2018년 12월",
    "price": 32500,
    "list_price": 40100,
-   "sales_index": 2370,
+   "sales_index": 2352,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -1139,8 +1139,8 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 95,
-   "steady_rank": 34
+   "best_rank": 108,
+   "steady_rank": 33
   },
   {
    "id": "yes24-67743200",
@@ -1166,7 +1166,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 120
+   "steady_rank": 119
   },
   {
    "id": "yes24-66791499",
@@ -1229,7 +1229,7 @@
    "release_month": "2019년 06월",
    "price": 53500,
    "list_price": 66000,
-   "sales_index": 1416,
+   "sales_index": 1476,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -1242,7 +1242,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 59
+   "steady_rank": 56
   },
   {
    "id": "yes24-201368499",
@@ -1281,7 +1281,7 @@
    "release_month": "2019년 08월",
    "price": 40300,
    "list_price": 49700,
-   "sales_index": 1212,
+   "sales_index": 1152,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -1294,7 +1294,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 79
+   "steady_rank": 83
   },
   {
    "id": "yes24-77251749",
@@ -1307,7 +1307,7 @@
    "release_month": "2019년 08월",
    "price": 43500,
    "list_price": 53700,
-   "sales_index": 7248,
+   "sales_index": 7350,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -1317,7 +1317,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 75,
+   "best_rank": 58,
    "steady_rank": 7
   },
   {
@@ -1331,7 +1331,7 @@
    "release_month": "2019년 08월",
    "price": 27200,
    "list_price": 33500,
-   "sales_index": 984,
+   "sales_index": 1104,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -1342,7 +1342,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 99
+   "steady_rank": 87
   },
   {
    "id": "yes24-78907717",
@@ -1355,7 +1355,7 @@
    "release_month": "2019년 10월",
    "price": 53600,
    "list_price": 66100,
-   "sales_index": 1854,
+   "sales_index": 1860,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -1368,7 +1368,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 45
+   "steady_rank": 44
   },
   {
    "id": "yes24-90762843",
@@ -1381,7 +1381,7 @@
    "release_month": "2020년 06월",
    "price": 68600,
    "list_price": 84600,
-   "sales_index": 1770,
+   "sales_index": 1830,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -1393,7 +1393,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 74,
+   "best_rank": 57,
    "steady_rank": 46
   },
   {
@@ -1442,7 +1442,7 @@
    "release_date": "2020-11-04",
    "genre": "사운드트랙(OST)",
    "limited": false,
-   "best_rank": 116,
+   "best_rank": null,
    "steady_rank": null,
    "in_new": false
   },
@@ -1507,7 +1507,7 @@
    "release_month": "2021년 06월",
    "price": 40800,
    "list_price": 50300,
-   "sales_index": 900,
+   "sales_index": 864,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -1520,7 +1520,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 113
+   "steady_rank": 117
   },
   {
    "id": "yes24-103284817",
@@ -1533,7 +1533,7 @@
    "release_month": "2021년 08월",
    "price": 32200,
    "list_price": 39700,
-   "sales_index": 1302,
+   "sales_index": 1362,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -1545,8 +1545,8 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": null,
-   "steady_rank": 67
+   "best_rank": 105,
+   "steady_rank": 63
   },
   {
    "id": "yes24-104987751",
@@ -1583,7 +1583,7 @@
    "release_month": "2021년 11월",
    "price": 45800,
    "list_price": 56500,
-   "sales_index": 2424,
+   "sales_index": 2370,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -1595,7 +1595,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 115,
+   "best_rank": null,
    "steady_rank": 32
   },
   {
@@ -1609,7 +1609,7 @@
    "release_month": "2022년 04월",
    "price": 45800,
    "list_price": 56500,
-   "sales_index": 1050,
+   "sales_index": 1020,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -1622,7 +1622,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 89
+   "steady_rank": 90
   },
   {
    "id": "yes24-107849852",
@@ -1635,7 +1635,7 @@
    "release_month": "2022년 05월",
    "price": 42900,
    "list_price": 52900,
-   "sales_index": 1968,
+   "sales_index": 1920,
    "status": "일시품절",
    "imported": true,
    "features": [
@@ -1661,7 +1661,7 @@
    "release_month": "2022년 07월",
    "price": 47200,
    "list_price": 58200,
-   "sales_index": 1281,
+   "sales_index": 1323,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -1673,8 +1673,34 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 47,
-   "steady_rank": 72
+   "best_rank": 44,
+   "steady_rank": 65
+  },
+  {
+   "id": "yes24-78224877",
+   "store": "YES24",
+   "url": "https://www.yes24.com/product/goods/78224877",
+   "image": "https://image.yes24.com/goods/78224877/L",
+   "title": "러브 액츄얼리 영화음악 (Love Actually OST) [레드&화이트 컬러 2LP]",
+   "artist": "Craig Armstrong",
+   "label": "Real Gone Music (USA)",
+   "release_month": "2022년 10월",
+   "price": 81500,
+   "list_price": 100600,
+   "sales_index": 684,
+   "status": "일시품절",
+   "imported": true,
+   "features": [
+    "한정반 / 게이트폴드"
+   ],
+   "reissue_hint": false,
+   "first_seen": "2026-12-17",
+   "release_date": "2022-10-21",
+   "genre": "사운드트랙(OST)",
+   "limited": true,
+   "best_rank": 106,
+   "steady_rank": null,
+   "in_new": false
   },
   {
    "id": "yes24-113789415",
@@ -1714,7 +1740,7 @@
    "release_month": "2022년 12월",
    "price": 54000,
    "list_price": 66700,
-   "sales_index": 1110,
+   "sales_index": 1008,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -1728,7 +1754,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 86
+   "steady_rank": 93
   },
   {
    "id": "yes24-116192622",
@@ -1741,7 +1767,7 @@
    "release_month": "2022년 12월",
    "price": 37800,
    "list_price": 46600,
-   "sales_index": 1746,
+   "sales_index": 1734,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -1803,7 +1829,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 93,
+   "best_rank": 83,
    "steady_rank": 40
   },
   {
@@ -1817,7 +1843,7 @@
    "release_month": "2023년 06월",
    "price": 46000,
    "list_price": 56800,
-   "sales_index": 2466,
+   "sales_index": 2406,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -1843,7 +1869,7 @@
    "release_month": "2023년 07월",
    "price": 71500,
    "list_price": 88200,
-   "sales_index": 2214,
+   "sales_index": 2184,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -1891,7 +1917,7 @@
    "release_month": "2023년 08월",
    "price": 44300,
    "list_price": 54600,
-   "sales_index": 1338,
+   "sales_index": 1320,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -1902,7 +1928,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 62
+   "steady_rank": 66
   },
   {
    "id": "yes24-96860421",
@@ -1915,7 +1941,7 @@
    "release_month": "2023년 08월",
    "price": 63700,
    "list_price": 78600,
-   "sales_index": 3102,
+   "sales_index": 3204,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -1927,8 +1953,8 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 94,
-   "steady_rank": 19
+   "best_rank": 69,
+   "steady_rank": 17
   },
   {
    "id": "yes24-4102723",
@@ -1941,7 +1967,7 @@
    "release_month": "2023년 08월",
    "price": 49900,
    "list_price": 61600,
-   "sales_index": 2640,
+   "sales_index": 2592,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -1952,7 +1978,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 27
+   "steady_rank": 28
   },
   {
    "id": "yes24-121994620",
@@ -1965,7 +1991,7 @@
    "release_month": "2023년 08월",
    "price": 49000,
    "list_price": 60400,
-   "sales_index": 1302,
+   "sales_index": 1362,
    "status": "판매중",
    "imported": false,
    "features": [],
@@ -1976,7 +2002,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 66
+   "steady_rank": 62
   },
   {
    "id": "yes24-120189812",
@@ -1989,7 +2015,7 @@
    "release_month": "2023년 09월",
    "price": 42900,
    "list_price": 52960,
-   "sales_index": 2898,
+   "sales_index": 2862,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -2002,7 +2028,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 23
+   "steady_rank": 22
   },
   {
    "id": "yes24-118958147",
@@ -2015,7 +2041,7 @@
    "release_month": "2023년 09월",
    "price": 55800,
    "list_price": 68800,
-   "sales_index": 1980,
+   "sales_index": 2040,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -2025,7 +2051,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 39,
+   "best_rank": 32,
    "steady_rank": 41
   },
   {
@@ -2063,7 +2089,7 @@
    "release_month": "2023년 10월",
    "price": 30700,
    "list_price": 37900,
-   "sales_index": 1203,
+   "sales_index": 1233,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -2073,8 +2099,8 @@
    "limited": false,
    "first_seen": "2026-12-11",
    "in_new": false,
-   "best_rank": 73,
-   "steady_rank": 80
+   "best_rank": 56,
+   "steady_rank": 76
   },
   {
    "id": "yes24-122969650",
@@ -2087,7 +2113,7 @@
    "release_month": "2023년 10월",
    "price": 58600,
    "list_price": 72300,
-   "sales_index": 2394,
+   "sales_index": 2316,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -2100,7 +2126,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 33
+   "steady_rank": 34
   },
   {
    "id": "yes24-108235723",
@@ -2113,7 +2139,7 @@
    "release_month": "2023년 12월",
    "price": 40100,
    "list_price": 49500,
-   "sales_index": 1692,
+   "sales_index": 1668,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -2125,8 +2151,8 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 114,
-   "steady_rank": 51
+   "best_rank": 104,
+   "steady_rank": 50
   },
   {
    "id": "yes24-123036281",
@@ -2139,7 +2165,7 @@
    "release_month": "2023년 12월",
    "price": 109200,
    "list_price": 134800,
-   "sales_index": 2718,
+   "sales_index": 2688,
    "status": "일시품절",
    "imported": true,
    "features": [
@@ -2217,7 +2243,7 @@
    "release_month": "2024년 01월",
    "price": 49000,
    "list_price": 60490,
-   "sales_index": 7494,
+   "sales_index": 7374,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -2229,7 +2255,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 32,
+   "best_rank": 68,
    "steady_rank": 6
   },
   {
@@ -2256,7 +2282,33 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 64
+   "steady_rank": 67
+  },
+  {
+   "id": "yes24-122881454",
+   "store": "YES24",
+   "url": "https://www.yes24.com/product/goods/122881454",
+   "image": "https://image.yes24.com/goods/122881454/L",
+   "title": "이소라 - 7집 [투명 터콰이즈 블루 컬러 2LP]",
+   "artist": "이소라",
+   "label": "주)에르타알레엔터테인먼트",
+   "release_month": "2024년 01월",
+   "price": 112400,
+   "list_price": 160500,
+   "sales_index": 558,
+   "status": "판매중",
+   "imported": false,
+   "features": [
+    "한정반 / 45rpm"
+   ],
+   "reissue_hint": false,
+   "first_seen": "2026-12-17",
+   "release_date": "2024-01-26",
+   "genre": "가요",
+   "limited": false,
+   "best_rank": 102,
+   "steady_rank": null,
+   "in_new": false
   },
   {
    "id": "yes24-122881188",
@@ -2269,7 +2321,7 @@
    "release_month": "2024년 01월",
    "price": 130000,
    "list_price": 160500,
-   "sales_index": 1878,
+   "sales_index": 1860,
    "status": "구매불가",
    "imported": false,
    "features": [
@@ -2295,7 +2347,7 @@
    "release_month": "2024년 01월",
    "price": 79000,
    "list_price": 97500,
-   "sales_index": 942,
+   "sales_index": 882,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -2308,7 +2360,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 105
+   "steady_rank": 116
   },
   {
    "id": "yes24-123297636",
@@ -2321,7 +2373,7 @@
    "release_month": "2024년 01월",
    "price": 75700,
    "list_price": 93400,
-   "sales_index": 882,
+   "sales_index": 942,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -2334,7 +2386,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 117
+   "steady_rank": 106
   },
   {
    "id": "yes24-122963778",
@@ -2347,7 +2399,7 @@
    "release_month": "2024년 02월",
    "price": 49000,
    "list_price": 60500,
-   "sales_index": 1344,
+   "sales_index": 1464,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -2360,7 +2412,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 61
+   "steady_rank": 57
   },
   {
    "id": "yes24-122963785",
@@ -2385,8 +2437,8 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 64,
-   "steady_rank": 15
+   "best_rank": 55,
+   "steady_rank": 14
   },
   {
    "id": "yes24-125138971",
@@ -2399,7 +2451,7 @@
    "release_month": "2024년 02월",
    "price": 51900,
    "list_price": 64100,
-   "sales_index": 1296,
+   "sales_index": 1266,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -2410,7 +2462,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 69
+   "steady_rank": 73
   },
   {
    "id": "yes24-123666022",
@@ -2450,7 +2502,7 @@
    "release_month": "2024년 05월",
    "price": 46700,
    "list_price": 66700,
-   "sales_index": 864,
+   "sales_index": 852,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -2464,7 +2516,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": null
+   "steady_rank": 120
   },
   {
    "id": "yes24-126457805",
@@ -2489,8 +2541,8 @@
    "limited": false,
    "first_seen": "2026-12-11",
    "in_new": false,
-   "best_rank": 111,
-   "steady_rank": 82
+   "best_rank": 101,
+   "steady_rank": 80
   },
   {
    "id": "yes24-127169821",
@@ -2566,7 +2618,31 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 119
+   "steady_rank": null
+  },
+  {
+   "id": "yes24-129455088",
+   "store": "YES24",
+   "url": "https://www.yes24.com/product/goods/129455088",
+   "image": "https://image.yes24.com/goods/129455088/L",
+   "title": "위플래쉬 영화음악 (Whiplash OST by Justin Hurwitz) [LP]",
+   "artist": "Justin Hurwitz",
+   "label": "Lakeshore Records",
+   "release_month": "2024년 08월",
+   "price": 54500,
+   "list_price": 67200,
+   "sales_index": 240,
+   "status": "일시품절",
+   "imported": true,
+   "features": [],
+   "reissue_hint": false,
+   "first_seen": "2026-12-17",
+   "release_date": "2024-08-30",
+   "genre": "사운드트랙(OST)",
+   "limited": false,
+   "best_rank": 100,
+   "steady_rank": null,
+   "in_new": false
   },
   {
    "id": "yes24-132818997",
@@ -2579,18 +2655,18 @@
    "release_month": "2024년 09월",
    "price": 44300,
    "list_price": 54600,
-   "sales_index": 510,
+   "sales_index": 552,
    "status": "판매중",
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-16",
    "release_date": "2024-09-25",
    "genre": "POP",
    "limited": false,
-   "best_rank": null,
-   "steady_rank": null,
-   "in_new": false
+   "first_seen": "2026-12-16",
+   "in_new": false,
+   "best_rank": 99,
+   "steady_rank": null
   },
   {
    "id": "yes24-133846224",
@@ -2603,7 +2679,7 @@
    "release_month": "2024년 09월",
    "price": 55000,
    "list_price": 67900,
-   "sales_index": 11766,
+   "sales_index": 11622,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -2615,7 +2691,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 92,
+   "best_rank": 82,
    "steady_rank": 4
   },
   {
@@ -2642,7 +2718,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 85
+   "steady_rank": 86
   },
   {
    "id": "yes24-128221121",
@@ -2666,7 +2742,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 21
+   "steady_rank": 20
   },
   {
    "id": "yes24-135179740",
@@ -2703,7 +2779,7 @@
    "release_month": "2024년 12월",
    "price": 59800,
    "list_price": 73800,
-   "sales_index": 1572,
+   "sales_index": 1578,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -2713,8 +2789,34 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 72,
-   "steady_rank": 52
+   "best_rank": 98,
+   "steady_rank": 53
+  },
+  {
+   "id": "yes24-139652993",
+   "store": "YES24",
+   "url": "https://www.yes24.com/product/goods/139652993",
+   "image": "https://image.yes24.com/goods/139652993/L",
+   "title": "Wham! (왬) - Last Christmas [LP]",
+   "artist": "Wham",
+   "label": "Sony Music",
+   "release_month": "2024년 12월",
+   "price": 37900,
+   "list_price": 46700,
+   "sales_index": 390,
+   "status": "판매중",
+   "imported": true,
+   "features": [
+    "12인치 / 싱글"
+   ],
+   "reissue_hint": false,
+   "first_seen": "2026-12-17",
+   "release_date": "2024-12-13",
+   "genre": "POP",
+   "limited": false,
+   "best_rank": 97,
+   "steady_rank": null,
+   "in_new": false
   },
   {
    "id": "yes24-143391574",
@@ -2740,7 +2842,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 65
+   "steady_rank": 69
   },
   {
    "id": "yes24-143908921",
@@ -2779,7 +2881,7 @@
    "release_month": "2025년 03월",
    "price": 44600,
    "list_price": 55100,
-   "sales_index": 2142,
+   "sales_index": 2178,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -2791,7 +2893,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 91,
+   "best_rank": 67,
    "steady_rank": 39
   },
   {
@@ -2805,7 +2907,7 @@
    "release_month": "2025년 04월",
    "price": 66800,
    "list_price": 82500,
-   "sales_index": 1296,
+   "sales_index": 1356,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -2818,7 +2920,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 68
+   "steady_rank": 64
   },
   {
    "id": "yes24-144076964",
@@ -2884,7 +2986,7 @@
    "release_month": "2025년 04월",
    "price": 49800,
    "list_price": 61500,
-   "sales_index": 5496,
+   "sales_index": 5436,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -2910,7 +3012,7 @@
    "release_month": "2025년 04월",
    "price": 49800,
    "list_price": 61500,
-   "sales_index": 3102,
+   "sales_index": 3138,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -2947,7 +3049,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 83
+   "steady_rank": 82
   },
   {
    "id": "yes24-148126823",
@@ -2960,7 +3062,7 @@
    "release_month": "2025년 07월",
    "price": 37900,
    "list_price": 46800,
-   "sales_index": 1014,
+   "sales_index": 984,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -2971,7 +3073,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 94
+   "steady_rank": 98
   },
   {
    "id": "yes24-148490720",
@@ -2997,7 +3099,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 100
+   "steady_rank": 101
   },
   {
    "id": "yes24-149617893",
@@ -3010,7 +3112,7 @@
    "release_month": "2025년 07월",
    "price": 50000,
    "list_price": 61700,
-   "sales_index": 1278,
+   "sales_index": 1266,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -3023,7 +3125,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 73
+   "steady_rank": 72
   },
   {
    "id": "yes24-148490768",
@@ -3036,7 +3138,7 @@
    "release_month": "2025년 07월",
    "price": 39500,
    "list_price": 48700,
-   "sales_index": 2298,
+   "sales_index": 2286,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -3047,7 +3149,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 35
+   "steady_rank": 36
   },
   {
    "id": "yes24-150111118",
@@ -3060,7 +3162,7 @@
    "release_month": "2025년 08월",
    "price": 72800,
    "list_price": 89800,
-   "sales_index": 5340,
+   "sales_index": 5304,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -3072,7 +3174,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 110,
+   "best_rank": null,
    "steady_rank": 10
   },
   {
@@ -3086,7 +3188,7 @@
    "release_month": "2025년 08월",
    "price": 51000,
    "list_price": 63000,
-   "sales_index": 906,
+   "sales_index": 894,
    "status": "판매중",
    "imported": false,
    "features": [],
@@ -3097,7 +3199,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 110
+   "steady_rank": 113
   },
   {
    "id": "yes24-146890307",
@@ -3123,7 +3225,7 @@
    "first_seen": "2026-12-13",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 116
+   "steady_rank": 115
   },
   {
    "id": "yes24-147083594",
@@ -3147,7 +3249,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 91
+   "steady_rank": 89
   },
   {
    "id": "yes24-147858986",
@@ -3160,7 +3262,7 @@
    "release_month": "2025년 08월",
    "price": 46500,
    "list_price": 57400,
-   "sales_index": 2508,
+   "sales_index": 2430,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -3170,8 +3272,8 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 71,
-   "steady_rank": 29
+   "best_rank": 96,
+   "steady_rank": 30
   },
   {
    "id": "yes24-152478707",
@@ -3210,7 +3312,7 @@
    "release_month": "2025년 09월",
    "price": 67600,
    "list_price": 83400,
-   "sales_index": 1734,
+   "sales_index": 1716,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -3234,7 +3336,7 @@
    "release_month": "2025년 10월",
    "price": 55500,
    "list_price": 68500,
-   "sales_index": 888,
+   "sales_index": 858,
    "status": "일시품절",
    "imported": true,
    "features": [],
@@ -3245,7 +3347,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 114
+   "steady_rank": 118
   },
   {
    "id": "yes24-152445149",
@@ -3258,7 +3360,7 @@
    "release_month": "2025년 10월",
    "price": 58500,
    "list_price": 72200,
-   "sales_index": 972,
+   "sales_index": 954,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -3269,7 +3371,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 101
+   "steady_rank": 102
   },
   {
    "id": "yes24-154292453",
@@ -3282,7 +3384,7 @@
    "release_month": "2025년 10월",
    "price": 28600,
    "list_price": 35300,
-   "sales_index": 960,
+   "sales_index": 948,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -3293,7 +3395,7 @@
    "first_seen": "2026-12-12",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 102
+   "steady_rank": 103
   },
   {
    "id": "yes24-148376997",
@@ -3330,7 +3432,7 @@
    "release_month": "2025년 11월",
    "price": 47000,
    "list_price": 58000,
-   "sales_index": 3996,
+   "sales_index": 3918,
    "status": "판매중",
    "imported": false,
    "features": [],
@@ -3341,7 +3443,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 16
+   "steady_rank": 15
   },
   {
    "id": "yes24-134602608",
@@ -3354,7 +3456,7 @@
    "release_month": "2025년 11월",
    "price": 57900,
    "list_price": 71400,
-   "sales_index": 11952,
+   "sales_index": 11856,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -3366,7 +3468,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 19,
+   "best_rank": 20,
    "steady_rank": 3
   },
   {
@@ -3380,7 +3482,7 @@
    "release_month": "2025년 11월",
    "price": 63700,
    "list_price": 78600,
-   "sales_index": 1416,
+   "sales_index": 1380,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -3393,7 +3495,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 58
+   "steady_rank": 61
   },
   {
    "id": "yes24-162102232",
@@ -3495,7 +3597,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 109
+   "steady_rank": 110
   },
   {
    "id": "yes24-167453916",
@@ -3547,7 +3649,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 93
+   "steady_rank": 91
   },
   {
    "id": "yes24-114885035",
@@ -3560,7 +3662,7 @@
    "release_month": "2025년 12월",
    "price": 45200,
    "list_price": 55800,
-   "sales_index": 1044,
+   "sales_index": 984,
    "status": "예약판매",
    "imported": true,
    "features": [
@@ -3572,8 +3674,8 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 113,
-   "steady_rank": 90
+   "best_rank": null,
+   "steady_rank": 99
   },
   {
    "id": "yes24-152103811",
@@ -3586,7 +3688,7 @@
    "release_month": "2025년 12월",
    "price": 58500,
    "list_price": 72200,
-   "sales_index": 1200,
+   "sales_index": 1176,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -3612,7 +3714,7 @@
    "release_month": "2025년 12월",
    "price": 62900,
    "list_price": 77600,
-   "sales_index": 5052,
+   "sales_index": 2796,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -3622,8 +3724,34 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 46,
-   "steady_rank": 11
+   "best_rank": 43,
+   "steady_rank": 24
+  },
+  {
+   "id": "yes24-167475026",
+   "store": "YES24",
+   "url": "https://www.yes24.com/product/goods/167475026",
+   "image": "https://image.yes24.com/goods/167475026/L",
+   "title": "Pink Floyd (핑크 플로이드) - Wish You Were Here [컬러 LP]",
+   "artist": "Pink Floyd",
+   "label": "Sony Music",
+   "release_month": "2025년 12월",
+   "price": 48600,
+   "list_price": 60000,
+   "sales_index": 1008,
+   "status": "판매중",
+   "imported": true,
+   "features": [
+    "Ex-US Exclusive Color Vinyl"
+   ],
+   "reissue_hint": false,
+   "first_seen": "2026-12-17",
+   "release_date": "2025-12-17",
+   "genre": "ROCK",
+   "limited": false,
+   "best_rank": null,
+   "steady_rank": 92,
+   "in_new": false
   },
   {
    "id": "yes24-172521195",
@@ -3648,7 +3776,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 109,
+   "best_rank": null,
    "steady_rank": null
   },
   {
@@ -3662,7 +3790,7 @@
    "release_month": "2026년 01월",
    "price": 54900,
    "list_price": 67800,
-   "sales_index": 19917,
+   "sales_index": 19887,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -3674,7 +3802,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 45,
+   "best_rank": 39,
    "steady_rank": null
   },
   {
@@ -3688,8 +3816,8 @@
    "release_month": "2026년 01월",
    "price": 54900,
    "list_price": 67800,
-   "sales_index": 20346,
-   "status": "판매중",
+   "sales_index": 20382,
+   "status": "일시품절",
    "imported": false,
    "features": [
     "게이트폴드 / 180g / 8p 인서트"
@@ -3700,7 +3828,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": null,
+   "best_rank": 81,
    "steady_rank": null
   },
   {
@@ -3714,7 +3842,7 @@
    "release_month": "2026년 01월",
    "price": 89100,
    "list_price": 110000,
-   "sales_index": 8496,
+   "sales_index": 8502,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -3726,7 +3854,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 38,
+   "best_rank": 42,
    "steady_rank": null
   },
   {
@@ -3750,7 +3878,7 @@
    "limited": false,
    "first_seen": "2026-12-14",
    "in_new": false,
-   "best_rank": 89,
+   "best_rank": null,
    "steady_rank": null
   },
   {
@@ -3776,7 +3904,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 90,
+   "best_rank": null,
    "steady_rank": null
   },
   {
@@ -3790,7 +3918,7 @@
    "release_month": "2026년 04월",
    "price": 42900,
    "list_price": 52900,
-   "sales_index": 9168,
+   "sales_index": 9204,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -3802,8 +3930,32 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 42,
+   "best_rank": 40,
    "steady_rank": null
+  },
+  {
+   "id": "yes24-188600401",
+   "store": "YES24",
+   "url": "https://www.yes24.com/product/goods/188600401",
+   "image": "https://image.yes24.com/goods/188600401/L",
+   "title": "양희은 - 양희은 1991 [투명 컬러 LP]",
+   "artist": "양희은",
+   "label": "마장뮤직앤픽처스",
+   "release_month": "2026년 05월",
+   "price": 49000,
+   "list_price": 60500,
+   "sales_index": 1908,
+   "status": "판매중",
+   "imported": false,
+   "features": [],
+   "reissue_hint": false,
+   "first_seen": "2026-12-17",
+   "release_date": "2026-05-29",
+   "genre": "가요",
+   "limited": false,
+   "best_rank": 94,
+   "steady_rank": null,
+   "in_new": false
   },
   {
    "id": "yes24-191013408",
@@ -3816,7 +3968,7 @@
    "release_month": "2026년 06월",
    "price": 44600,
    "list_price": 55100,
-   "sales_index": 3297,
+   "sales_index": 3261,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -3828,7 +3980,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 63,
+   "best_rank": 80,
    "steady_rank": null
   },
   {
@@ -3878,7 +4030,7 @@
    "limited": false,
    "first_seen": "2026-12-11",
    "in_new": false,
-   "best_rank": 107,
+   "best_rank": null,
    "steady_rank": null
   },
   {
@@ -3928,7 +4080,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 103,
+   "best_rank": 93,
    "steady_rank": null
   },
   {
@@ -3942,18 +4094,18 @@
    "release_month": "2026년 08월",
    "price": 65100,
    "list_price": 80400,
-   "sales_index": 1464,
+   "sales_index": 1584,
    "status": "예약판매",
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-16",
    "release_date": "2026-08-27",
    "genre": "클래식",
    "limited": true,
-   "best_rank": 27,
-   "steady_rank": null,
-   "in_new": false
+   "first_seen": "2026-12-16",
+   "in_new": false,
+   "best_rank": 25,
+   "steady_rank": null
   },
   {
    "id": "yes24-194783450",
@@ -3966,7 +4118,7 @@
    "release_month": "2026년 08월",
    "price": 52000,
    "list_price": 64200,
-   "sales_index": 1518,
+   "sales_index": 1578,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -3978,7 +4130,7 @@
    "limited": false,
    "first_seen": "2026-12-14",
    "in_new": false,
-   "best_rank": 104,
+   "best_rank": 78,
    "steady_rank": null
   },
   {
@@ -4004,7 +4156,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 106,
+   "best_rank": null,
    "steady_rank": null
   },
   {
@@ -4030,7 +4182,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 105,
+   "best_rank": null,
    "steady_rank": null
   },
   {
@@ -4044,7 +4196,7 @@
    "release_month": "2026년 09월",
    "price": 54900,
    "list_price": 67800,
-   "sales_index": 6228,
+   "sales_index": 6288,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -4056,7 +4208,7 @@
    "limited": false,
    "first_seen": "2026-12-14",
    "in_new": false,
-   "best_rank": 57,
+   "best_rank": 47,
    "steady_rank": null
   },
   {
@@ -4070,7 +4222,7 @@
    "release_month": "2026년 09월",
    "price": 79000,
    "list_price": 97500,
-   "sales_index": 50814,
+   "sales_index": 50784,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -4082,7 +4234,7 @@
    "limited": false,
    "first_seen": "2026-12-12",
    "in_new": false,
-   "best_rank": 41,
+   "best_rank": 36,
    "steady_rank": null
   },
   {
@@ -4106,7 +4258,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 108,
+   "best_rank": 95,
    "steady_rank": null
   },
   {
@@ -4120,7 +4272,7 @@
    "release_month": "2026년 09월",
    "price": 50200,
    "list_price": 61900,
-   "sales_index": 825,
+   "sales_index": 807,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -4130,7 +4282,7 @@
    "limited": false,
    "first_seen": "2026-12-11",
    "in_new": false,
-   "best_rank": 70,
+   "best_rank": 77,
    "steady_rank": null
   },
   {
@@ -4194,7 +4346,7 @@
    "release_month": "2026년 10월",
    "price": 67200,
    "list_price": 83000,
-   "sales_index": 1368,
+   "sales_index": 1362,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -4206,7 +4358,7 @@
    "limited": false,
    "first_seen": "2026-12-12",
    "in_new": false,
-   "best_rank": 88,
+   "best_rank": 92,
    "steady_rank": null
   },
   {
@@ -4552,7 +4704,7 @@
    "release_month": "2026년 10월",
    "price": 82600,
    "list_price": 102000,
-   "sales_index": 4392,
+   "sales_index": 4254,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -4564,7 +4716,7 @@
    "limited": false,
    "first_seen": "2026-12-14",
    "in_new": false,
-   "best_rank": 56,
+   "best_rank": 52,
    "steady_rank": null
   },
   {
@@ -5270,7 +5422,7 @@
    "limited": false,
    "first_seen": "2026-12-16",
    "in_new": false,
-   "best_rank": 61,
+   "best_rank": 53,
    "steady_rank": null
   },
   {
@@ -5813,7 +5965,7 @@
    "release_month": "2026년 10월",
    "price": 60100,
    "list_price": 74100,
-   "sales_index": 780,
+   "sales_index": 744,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -5825,7 +5977,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 59,
+   "best_rank": 75,
    "steady_rank": null
   },
   {
@@ -5877,6 +6029,32 @@
    "in_new": false,
    "best_rank": null,
    "steady_rank": null
+  },
+  {
+   "id": "yes24-196821097",
+   "store": "YES24",
+   "url": "https://www.yes24.com/product/goods/196821097",
+   "image": "https://image.yes24.com/goods/196821097/L",
+   "title": "한스 짐머 영화음악 오케스트라 연주 앨범 (The World of Hans Zimmer - Best of) [컬러 2LP]",
+   "artist": "Hans Zimmer",
+   "label": "Sony Music",
+   "release_month": "2026년 10월",
+   "price": 66500,
+   "list_price": 82000,
+   "sales_index": 474,
+   "status": "판매중",
+   "imported": true,
+   "features": [
+    "게이트폴드 / 컬러 레이저 에칭 한정반"
+   ],
+   "reissue_hint": false,
+   "first_seen": "2026-12-17",
+   "release_date": "2026-10-28",
+   "genre": "사운드트랙(OST)",
+   "limited": false,
+   "best_rank": 89,
+   "steady_rank": null,
+   "in_new": false
   },
   {
    "id": "yes24-199525130",
@@ -6185,7 +6363,7 @@
    "release_month": "2026년 10월",
    "price": 54900,
    "list_price": 67800,
-   "sales_index": 14694,
+   "sales_index": 15594,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -6197,7 +6375,7 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 2,
+   "best_rank": 1,
    "steady_rank": null
   },
   {
@@ -6263,7 +6441,7 @@
    "release_month": "2026년 11월",
    "price": 49900,
    "list_price": 61600,
-   "sales_index": 84,
+   "sales_index": 54,
    "status": "일시품절",
    "imported": true,
    "features": [],
@@ -6339,7 +6517,7 @@
    "release_month": "2026년 11월",
    "price": 62600,
    "list_price": 77200,
-   "sales_index": 54,
+   "sales_index": 114,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -6448,7 +6626,7 @@
    "limited": false,
    "first_seen": "2026-12-16",
    "in_new": false,
-   "best_rank": 101,
+   "best_rank": 90,
    "steady_rank": null
   },
   {
@@ -6488,7 +6666,7 @@
    "release_month": "2026년 11월",
    "price": 84500,
    "list_price": 104300,
-   "sales_index": 816,
+   "sales_index": 876,
    "status": "예약판매",
    "imported": true,
    "features": [
@@ -6500,7 +6678,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": null,
+   "best_rank": 120,
    "steady_rank": null
   },
   {
@@ -6589,7 +6767,7 @@
    "price": 39000,
    "list_price": 48100,
    "sales_index": 1038,
-   "status": "판매중",
+   "status": "일시품절",
    "imported": true,
    "features": [],
    "reissue_hint": false,
@@ -6598,7 +6776,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 49,
+   "best_rank": 45,
    "steady_rank": null
   },
   {
@@ -6716,7 +6894,7 @@
    "release_month": "2026년 11월",
    "price": 69800,
    "list_price": 86200,
-   "sales_index": 120204,
+   "sales_index": 120474,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -6728,7 +6906,7 @@
    "limited": false,
    "first_seen": "2026-12-11",
    "in_new": false,
-   "best_rank": 6,
+   "best_rank": 5,
    "steady_rank": null
   },
   {
@@ -6990,7 +7168,7 @@
    "release_month": "2026년 11월",
    "price": 53500,
    "list_price": 66000,
-   "sales_index": 3936,
+   "sales_index": 3756,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -7002,7 +7180,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 68,
+   "best_rank": 65,
    "steady_rank": null
   },
   {
@@ -7016,7 +7194,7 @@
    "release_month": "2026년 11월",
    "price": 139800,
    "list_price": 172600,
-   "sales_index": 3534,
+   "sales_index": 3546,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -7028,7 +7206,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 55,
+   "best_rank": 50,
    "steady_rank": null
   },
   {
@@ -7082,6 +7260,32 @@
    "in_new": true,
    "best_rank": null,
    "steady_rank": null
+  },
+  {
+   "id": "yes24-193990851",
+   "store": "YES24",
+   "url": "https://www.yes24.com/product/goods/193990851",
+   "image": "https://image.yes24.com/goods/193990851/L",
+   "title": "최백호 - 50주년 기념앨범 〈박수〉 [골드 컬러 LP]",
+   "artist": "최백호",
+   "label": "Stone Music Entertainment",
+   "release_month": "2026년 11월",
+   "price": 52000,
+   "list_price": 64200,
+   "sales_index": 2904,
+   "status": "판매중",
+   "imported": false,
+   "features": [
+    "180g / 33 RPM / 가사지"
+   ],
+   "reissue_hint": true,
+   "first_seen": "2026-12-17",
+   "release_date": "2026-11-09",
+   "genre": "가요",
+   "limited": false,
+   "best_rank": 79,
+   "steady_rank": null,
+   "in_new": false
   },
   {
    "id": "yes24-200662991",
@@ -7386,7 +7590,7 @@
    "release_month": "2026년 11월",
    "price": 41100,
    "list_price": 50700,
-   "sales_index": 168,
+   "sales_index": 150,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -7708,7 +7912,7 @@
    "release_month": "2026년 11월",
    "price": 67200,
    "list_price": 83000,
-   "sales_index": 534,
+   "sales_index": 516,
    "status": "일시품절",
    "imported": true,
    "features": [
@@ -8002,7 +8206,7 @@
    "release_month": "2026년 11월",
    "price": 37200,
    "list_price": 45900,
-   "sales_index": 306,
+   "sales_index": 276,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -8294,7 +8498,7 @@
    "release_month": "2026년 11월",
    "price": 65800,
    "list_price": 81200,
-   "sales_index": 54,
+   "sales_index": 24,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -8444,7 +8648,7 @@
    "release_month": "2026년 11월",
    "price": 40000,
    "list_price": 49400,
-   "sales_index": 816,
+   "sales_index": 786,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -8846,7 +9050,7 @@
    "release_month": "2026년 11월",
    "price": 53500,
    "list_price": 66000,
-   "sales_index": 2100,
+   "sales_index": 1947,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -8872,7 +9076,7 @@
    "release_month": "2026년 11월",
    "price": 39000,
    "list_price": 48140,
-   "sales_index": 774,
+   "sales_index": 732,
    "status": "예약판매",
    "imported": true,
    "features": [],
@@ -8882,7 +9086,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 48,
+   "best_rank": 63,
    "steady_rank": null
   },
   {
@@ -8896,7 +9100,7 @@
    "release_month": "2026년 11월",
    "price": 39000,
    "list_price": 48100,
-   "sales_index": 432,
+   "sales_index": 372,
    "status": "예약판매",
    "imported": true,
    "features": [],
@@ -8906,7 +9110,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": null,
+   "best_rank": 117,
    "steady_rank": null
   },
   {
@@ -9118,7 +9322,7 @@
    "release_month": "2026년 11월",
    "price": 42900,
    "list_price": 53000,
-   "sales_index": 156,
+   "sales_index": 138,
    "status": "일시품절",
    "imported": true,
    "features": [],
@@ -9316,7 +9520,7 @@
    "release_month": "2026년 11월",
    "price": 41200,
    "list_price": 50900,
-   "sales_index": 138,
+   "sales_index": 198,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -9468,7 +9672,7 @@
    "release_month": "2026년 11월",
    "price": 45800,
    "list_price": 56500,
-   "sales_index": 144,
+   "sales_index": 126,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -10186,7 +10390,7 @@
    "release_month": "2026년 11월",
    "price": 54900,
    "list_price": 67700,
-   "sales_index": 5478,
+   "sales_index": 5466,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -10196,7 +10400,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 31,
+   "best_rank": 35,
    "steady_rank": null
   },
   {
@@ -10414,7 +10618,7 @@
    "release_month": "2026년 11월",
    "price": 99900,
    "list_price": 123300,
-   "sales_index": 48,
+   "sales_index": 108,
    "status": "예약판매",
    "imported": true,
    "features": [
@@ -10764,7 +10968,7 @@
    "release_month": "2026년 11월",
    "price": 54900,
    "list_price": 67800,
-   "sales_index": 555,
+   "sales_index": 597,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -10816,7 +11020,7 @@
    "release_month": "2026년 11월",
    "price": 40300,
    "list_price": 49800,
-   "sales_index": 210,
+   "sales_index": 192,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -10840,7 +11044,7 @@
    "release_month": "2026년 11월",
    "price": 70200,
    "list_price": 86600,
-   "sales_index": 1248,
+   "sales_index": 1230,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -10852,7 +11056,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 100,
+   "best_rank": 119,
    "steady_rank": null
   },
   {
@@ -10940,7 +11144,7 @@
    "release_month": "2026년 11월",
    "price": 51000,
    "list_price": 63000,
-   "sales_index": 1173,
+   "sales_index": 1143,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -10966,7 +11170,7 @@
    "release_month": "2026년 11월",
    "price": 66000,
    "list_price": 81500,
-   "sales_index": 1281,
+   "sales_index": 1221,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -10992,7 +11196,7 @@
    "release_month": "2026년 11월",
    "price": 52000,
    "list_price": 64190,
-   "sales_index": 990,
+   "sales_index": 972,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -11018,7 +11222,7 @@
    "release_month": "2026년 11월",
    "price": 69800,
    "list_price": 86200,
-   "sales_index": 9048,
+   "sales_index": 8988,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -11030,7 +11234,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 84,
+   "best_rank": 74,
    "steady_rank": null
   },
   {
@@ -11044,7 +11248,7 @@
    "release_month": "2026년 11월",
    "price": 82000,
    "list_price": 101200,
-   "sales_index": 44016,
+   "sales_index": 43446,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -11056,7 +11260,7 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 25,
+   "best_rank": 24,
    "steady_rank": null
   },
   {
@@ -11070,7 +11274,7 @@
    "release_month": "2026년 11월",
    "price": 59400,
    "list_price": 73300,
-   "sales_index": 13974,
+   "sales_index": 13698,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -11082,7 +11286,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 50,
+   "best_rank": 51,
    "steady_rank": null
   },
   {
@@ -11122,7 +11326,7 @@
    "release_month": "2026년 11월",
    "price": 52000,
    "list_price": 64200,
-   "sales_index": 966,
+   "sales_index": 936,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -11532,7 +11736,7 @@
    "release_month": "2026년 11월",
    "price": 51500,
    "list_price": 63500,
-   "sales_index": 1176,
+   "sales_index": 1146,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -11544,7 +11748,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 44,
+   "best_rank": 41,
    "steady_rank": null
   },
   {
@@ -11630,7 +11834,7 @@
    "release_month": "2026년 11월",
    "price": 88700,
    "list_price": 109500,
-   "sales_index": 1044,
+   "sales_index": 1026,
    "status": "일시품절",
    "imported": true,
    "features": [
@@ -11808,7 +12012,7 @@
    "release_month": "2026년 11월",
    "price": 49000,
    "list_price": 60500,
-   "sales_index": 13299,
+   "sales_index": 13227,
    "status": "일시품절",
    "imported": false,
    "features": [
@@ -11820,7 +12024,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 26,
+   "best_rank": 31,
    "steady_rank": null
   },
   {
@@ -11834,7 +12038,7 @@
    "release_month": "2026년 11월",
    "price": 49000,
    "list_price": 60400,
-   "sales_index": 2574,
+   "sales_index": 2586,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -11846,7 +12050,7 @@
    "limited": false,
    "first_seen": "2026-12-12",
    "in_new": false,
-   "best_rank": 102,
+   "best_rank": 91,
    "steady_rank": null
   },
   {
@@ -11886,7 +12090,7 @@
    "release_month": "2026년 11월",
    "price": 69800,
    "list_price": 86200,
-   "sales_index": 18483,
+   "sales_index": 18393,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -11898,7 +12102,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 51,
+   "best_rank": 46,
    "steady_rank": null
   },
   {
@@ -13374,7 +13578,7 @@
    "release_month": "2026년 12월",
    "price": 52700,
    "list_price": 65100,
-   "sales_index": 11766,
+   "sales_index": 11574,
    "status": "일시품절",
    "imported": false,
    "features": [
@@ -13554,7 +13758,7 @@
    "release_month": "2026년 12월",
    "price": 53600,
    "list_price": 66200,
-   "sales_index": 102,
+   "sales_index": 84,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -13604,7 +13808,7 @@
    "release_month": "2026년 12월",
    "price": 57900,
    "list_price": 71400,
-   "sales_index": 2136,
+   "sales_index": 2190,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -13616,7 +13820,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 40,
+   "best_rank": 38,
    "steady_rank": null
   },
   {
@@ -13706,7 +13910,7 @@
    "release_month": "2026년 12월",
    "price": 68600,
    "list_price": 84700,
-   "sales_index": 354,
+   "sales_index": 336,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -13852,7 +14056,7 @@
    "release_month": "2026년 12월",
    "price": 66000,
    "list_price": 81400,
-   "sales_index": 144,
+   "sales_index": 126,
    "status": "일시품절",
    "imported": true,
    "features": [],
@@ -13948,7 +14152,7 @@
    "release_month": "2026년 12월",
    "price": 75400,
    "list_price": 93100,
-   "sales_index": 312,
+   "sales_index": 294,
    "status": "일시품절",
    "imported": true,
    "features": [],
@@ -14022,7 +14226,7 @@
    "release_month": "2026년 12월",
    "price": 53500,
    "list_price": 66000,
-   "sales_index": 5583,
+   "sales_index": 5403,
    "status": "일시품절",
    "imported": false,
    "features": [
@@ -14072,7 +14276,7 @@
    "release_month": "2026년 12월",
    "price": 49000,
    "list_price": 60500,
-   "sales_index": 7128,
+   "sales_index": 6870,
    "status": "판매중",
    "imported": false,
    "features": [],
@@ -14082,7 +14286,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 67,
+   "best_rank": 64,
    "steady_rank": null
   },
   {
@@ -14096,7 +14300,7 @@
    "release_month": "2026년 12월",
    "price": 42900,
    "list_price": 53000,
-   "sales_index": 27144,
+   "sales_index": 26529,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -14122,7 +14326,7 @@
    "release_month": "2026년 12월",
    "price": 49000,
    "list_price": 60500,
-   "sales_index": 930,
+   "sales_index": 912,
    "status": "판매중",
    "imported": false,
    "features": [],
@@ -14196,7 +14400,7 @@
    "release_month": "2026년 12월",
    "price": 50500,
    "list_price": 62300,
-   "sales_index": 1608,
+   "sales_index": 1650,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -14208,7 +14412,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": null,
+   "best_rank": 114,
    "steady_rank": null
   },
   {
@@ -14337,7 +14541,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 29,
+   "best_rank": 34,
    "steady_rank": null
   },
   {
@@ -14351,7 +14555,7 @@
    "release_month": "2026년 12월",
    "price": 75400,
    "list_price": 93100,
-   "sales_index": 60,
+   "sales_index": 42,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -14377,7 +14581,7 @@
    "release_month": "2026년 12월",
    "price": 75400,
    "list_price": 93100,
-   "sales_index": 102,
+   "sales_index": 84,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -14403,7 +14607,7 @@
    "release_month": "2026년 12월",
    "price": 75400,
    "list_price": 93100,
-   "sales_index": 60,
+   "sales_index": 42,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -14429,7 +14633,7 @@
    "release_month": "2026년 12월",
    "price": 75400,
    "list_price": 93100,
-   "sales_index": 60,
+   "sales_index": 42,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -14455,7 +14659,7 @@
    "release_month": "2026년 12월",
    "price": 75400,
    "list_price": 93100,
-   "sales_index": 60,
+   "sales_index": 42,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -14481,7 +14685,7 @@
    "release_month": "2026년 12월",
    "price": 44600,
    "list_price": 55100,
-   "sales_index": 1044,
+   "sales_index": 1026,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -14703,7 +14907,7 @@
    "release_month": "2026년 12월",
    "price": 41500,
    "list_price": 51200,
-   "sales_index": 270,
+   "sales_index": 225,
    "status": "일시품절",
    "imported": true,
    "features": [],
@@ -14713,7 +14917,7 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 99,
+   "best_rank": null,
    "steady_rank": null
   },
   {
@@ -14777,7 +14981,7 @@
    "release_month": "2026년 12월",
    "price": 30700,
    "list_price": 37900,
-   "sales_index": 120,
+   "sales_index": 102,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -15159,7 +15363,7 @@
    "release_month": "2026년 12월",
    "price": 55000,
    "list_price": 67900,
-   "sales_index": 102,
+   "sales_index": 84,
    "status": "예약판매",
    "imported": true,
    "features": [
@@ -15233,7 +15437,7 @@
    "release_month": "2026년 12월",
    "price": 99400,
    "list_price": 122700,
-   "sales_index": 510,
+   "sales_index": 438,
    "status": "일시품절",
    "imported": true,
    "features": [
@@ -15245,7 +15449,7 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 83,
+   "best_rank": null,
    "steady_rank": null
   },
   {
@@ -15283,7 +15487,7 @@
    "release_month": "2026년 12월",
    "price": 42900,
    "list_price": 53000,
-   "sales_index": 240,
+   "sales_index": 264,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -15293,7 +15497,7 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 98,
+   "best_rank": 115,
    "steady_rank": null
   },
   {
@@ -15405,7 +15609,7 @@
    "release_month": "2026년 12월",
    "price": 80600,
    "list_price": 99500,
-   "sales_index": 162,
+   "sales_index": 144,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -15452,7 +15656,7 @@
    "url": "https://www.yes24.com/product/goods/203590778",
    "image": "https://image.yes24.com/goods/203590778/L",
    "title": "Jim O'Rourke (짐 오루크) - All Kinds of People ~love Burt Bacharach~ [LP]",
-   "artist": "Hosono Haruomi, Kahimi Karie, Yakushimaru Etsuko, Kosaka Chu, Jim O′Rourke",
+   "artist": "Jim O′Rourke, Hosono Haruomi, Kahimi Karie, Yakushimaru Etsuko, Kosaka Chu",
    "label": "BJL",
    "release_month": "2026년 12월",
    "price": 51400,
@@ -15729,7 +15933,7 @@
    "limited": false,
    "first_seen": "2026-12-12",
    "in_new": false,
-   "best_rank": 86,
+   "best_rank": null,
    "steady_rank": null
   },
   {
@@ -15755,7 +15959,7 @@
    "limited": false,
    "first_seen": "2026-12-12",
    "in_new": false,
-   "best_rank": 87,
+   "best_rank": null,
    "steady_rank": null
   },
   {
@@ -15769,7 +15973,7 @@
    "release_month": "2026년 12월",
    "price": 93600,
    "list_price": 115600,
-   "sales_index": 2664,
+   "sales_index": 744,
    "status": "구매불가",
    "imported": true,
    "features": [
@@ -15781,7 +15985,7 @@
    "limited": false,
    "first_seen": "2026-12-12",
    "in_new": false,
-   "best_rank": 11,
+   "best_rank": 54,
    "steady_rank": null
   },
   {
@@ -15807,7 +16011,7 @@
    "limited": false,
    "first_seen": "2026-12-12",
    "in_new": false,
-   "best_rank": 69,
+   "best_rank": null,
    "steady_rank": null
   },
   {
@@ -15833,7 +16037,7 @@
    "limited": false,
    "first_seen": "2026-12-12",
    "in_new": false,
-   "best_rank": 35,
+   "best_rank": null,
    "steady_rank": null
   },
   {
@@ -15859,7 +16063,7 @@
    "limited": false,
    "first_seen": "2026-12-12",
    "in_new": false,
-   "best_rank": 62,
+   "best_rank": null,
    "steady_rank": null
   },
   {
@@ -15899,7 +16103,7 @@
    "release_month": "2026년 12월",
    "price": 84000,
    "list_price": 103700,
-   "sales_index": 3360,
+   "sales_index": 3402,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -15911,7 +16115,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 14,
+   "best_rank": 12,
    "steady_rank": null
   },
   {
@@ -16022,7 +16226,7 @@
    "price": 74400,
    "list_price": 91850,
    "sales_index": 0,
-   "status": "예약판매",
+   "status": "판매중",
    "imported": true,
    "features": [
     "180g / 리마스터링"
@@ -16074,7 +16278,7 @@
    "price": 37200,
    "list_price": 45920,
    "sales_index": 120,
-   "status": "예약판매",
+   "status": "판매중",
    "imported": true,
    "features": [
     "180g"
@@ -16100,7 +16304,7 @@
    "price": 37200,
    "list_price": 45920,
    "sales_index": 240,
-   "status": "예약판매",
+   "status": "판매중",
    "imported": true,
    "features": [
     "180g"
@@ -16111,7 +16315,7 @@
    "limited": true,
    "first_seen": "2026-12-11",
    "in_new": true,
-   "best_rank": 97,
+   "best_rank": 88,
    "steady_rank": null
   },
   {
@@ -16126,7 +16330,7 @@
    "price": 48600,
    "list_price": 60000,
    "sales_index": 60,
-   "status": "예약판매",
+   "status": "판매중",
    "imported": true,
    "features": [],
    "reissue_hint": false,
@@ -16150,7 +16354,7 @@
    "price": 37200,
    "list_price": 45920,
    "sales_index": 60,
-   "status": "예약판매",
+   "status": "판매중",
    "imported": true,
    "features": [],
    "reissue_hint": false,
@@ -16174,7 +16378,7 @@
    "price": 37200,
    "list_price": 45920,
    "sales_index": 480,
-   "status": "예약판매",
+   "status": "판매중",
    "imported": true,
    "features": [
     "180g / 재발매"
@@ -16185,7 +16389,7 @@
    "limited": true,
    "first_seen": "2026-12-11",
    "in_new": true,
-   "best_rank": 52,
+   "best_rank": 48,
    "steady_rank": null
   },
   {
@@ -16199,7 +16403,7 @@
    "release_month": "2026년 12월",
    "price": 54000,
    "list_price": 66700,
-   "sales_index": 1092,
+   "sales_index": 1074,
    "status": "판매중",
    "imported": false,
    "features": [
@@ -16211,7 +16415,7 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 58,
+   "best_rank": 62,
    "steady_rank": null
   },
   {
@@ -16226,7 +16430,7 @@
    "price": 64400,
    "list_price": 79500,
    "sales_index": 120,
-   "status": "예약판매",
+   "status": "판매중",
    "imported": true,
    "features": [
     "180g / 팁-온 게이트폴드 / QRP프레싱"
@@ -16252,7 +16456,7 @@
    "price": 68600,
    "list_price": 84700,
    "sales_index": 0,
-   "status": "예약판매",
+   "status": "판매중",
    "imported": true,
    "features": [
     "한정반 / 180g"
@@ -16278,7 +16482,7 @@
    "price": 68600,
    "list_price": 84700,
    "sales_index": 120,
-   "status": "예약판매",
+   "status": "판매중",
    "imported": true,
    "features": [
     "한정반 / 180g / 리마스터링"
@@ -16327,7 +16531,7 @@
    "release_month": "2026년 12월",
    "price": 51500,
    "list_price": 63500,
-   "sales_index": 120,
+   "sales_index": 180,
    "status": "일시품절",
    "imported": true,
    "features": [],
@@ -16337,7 +16541,7 @@
    "limited": false,
    "first_seen": "2026-12-12",
    "in_new": true,
-   "best_rank": null,
+   "best_rank": 116,
    "steady_rank": null
   },
   {
@@ -16351,8 +16555,8 @@
    "release_month": "2026년 12월",
    "price": 37200,
    "list_price": 45900,
-   "sales_index": 840,
-   "status": "예약판매",
+   "sales_index": 960,
+   "status": "일시품절",
    "imported": true,
    "features": [
     "180g / 재발매"
@@ -16363,7 +16567,7 @@
    "limited": true,
    "first_seen": "2026-12-11",
    "in_new": true,
-   "best_rank": 34,
+   "best_rank": 29,
    "steady_rank": null
   },
   {
@@ -16377,7 +16581,7 @@
    "release_month": "2026년 12월",
    "price": 42900,
    "list_price": 52960,
-   "sales_index": 420,
+   "sales_index": 384,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -16387,7 +16591,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 53,
+   "best_rank": 73,
    "steady_rank": null
   },
   {
@@ -16401,7 +16605,7 @@
    "release_month": "2026년 12월",
    "price": 42900,
    "list_price": 52960,
-   "sales_index": 300,
+   "sales_index": 246,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -16411,7 +16615,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 82,
+   "best_rank": null,
    "steady_rank": null
   },
   {
@@ -16425,7 +16629,7 @@
    "release_month": "2026년 12월",
    "price": 42900,
    "list_price": 52960,
-   "sales_index": 300,
+   "sales_index": 246,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -16435,7 +16639,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 81,
+   "best_rank": null,
    "steady_rank": null
   },
   {
@@ -17216,7 +17420,7 @@
    "price": 61100,
    "list_price": 75400,
    "sales_index": 60,
-   "status": "예약판매",
+   "status": "판매중",
    "imported": true,
    "features": [
     "180g"
@@ -17292,15 +17496,15 @@
    "price": 55900,
    "list_price": 69000,
    "sales_index": 0,
-   "status": "예약판매",
+   "status": "판매중",
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-16",
-   "in_new": true,
    "release_date": "2026-12-18",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-16",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -17315,7 +17519,7 @@
    "release_month": "2026년 12월",
    "price": 67900,
    "list_price": 83800,
-   "sales_index": 0,
+   "sales_index": 60,
    "status": "예약판매",
    "imported": true,
    "features": [
@@ -17441,16 +17645,16 @@
    "release_month": "2026년 12월",
    "price": 84500,
    "list_price": 104300,
-   "sales_index": 0,
-   "status": "예약판매",
+   "sales_index": 120,
+   "status": "판매중",
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-16",
-   "in_new": true,
    "release_date": "2026-12-18",
    "genre": "POP",
    "limited": false,
+   "first_seen": "2026-12-16",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -17541,7 +17745,7 @@
    "release_month": "2027년 01월",
    "price": 55500,
    "list_price": 68500,
-   "sales_index": 846,
+   "sales_index": 774,
    "status": "예약판매",
    "imported": true,
    "features": [
@@ -17620,15 +17824,15 @@
    "price": 71500,
    "list_price": 88270,
    "sales_index": 0,
-   "status": "예약판매",
+   "status": "판매중",
    "imported": true,
    "features": [],
    "reissue_hint": false,
-   "first_seen": "2026-12-16",
-   "in_new": true,
    "release_date": "2026-12-18",
    "genre": "ROCK",
    "limited": false,
+   "first_seen": "2026-12-16",
+   "in_new": true,
    "best_rank": null,
    "steady_rank": null
   },
@@ -18057,6 +18261,32 @@
    "steady_rank": null
   },
   {
+   "id": "yes24-205901798",
+   "store": "YES24",
+   "url": "https://www.yes24.com/product/goods/205901798",
+   "image": "https://image.yes24.com/goods/205901798/L",
+   "title": "Andr - EP : SKIN [그린 마블 컬러 LP]",
+   "artist": "Andr",
+   "label": "Record Lounge",
+   "release_month": "2026년 12월",
+   "price": 52000,
+   "list_price": 64200,
+   "sales_index": 300,
+   "status": "예약판매",
+   "imported": false,
+   "features": [
+    "180g / 스페셜 이너슬리브"
+   ],
+   "reissue_hint": false,
+   "first_seen": "2026-12-17",
+   "in_new": true,
+   "release_date": "2026-12-21",
+   "genre": "가요",
+   "limited": false,
+   "best_rank": 72,
+   "steady_rank": null
+  },
+  {
    "id": "yes24-200720273",
    "store": "YES24",
    "url": "https://www.yes24.com/product/goods/200720273",
@@ -18067,7 +18297,7 @@
    "release_month": "2026년 12월",
    "price": 47500,
    "list_price": 58600,
-   "sales_index": 4854,
+   "sales_index": 4926,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -18079,7 +18309,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 30,
+   "best_rank": 28,
    "steady_rank": null
   },
   {
@@ -18093,7 +18323,7 @@
    "release_month": "2026년 12월",
    "price": 47500,
    "list_price": 58600,
-   "sales_index": 7647,
+   "sales_index": 7749,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -18105,7 +18335,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 28,
+   "best_rank": 27,
    "steady_rank": null
   },
   {
@@ -18135,6 +18365,32 @@
    "steady_rank": null
   },
   {
+   "id": "yes24-205904742",
+   "store": "YES24",
+   "url": "https://www.yes24.com/product/goods/205904742",
+   "image": "https://image.yes24.com/goods/205904742/L",
+   "title": "찬민 (CHANMIN) - EP : 호흡 I [트랜스패런트 컬러리스 컬러 LP]",
+   "artist": "찬민",
+   "label": "Record Lounge",
+   "release_month": "2026년 12월",
+   "price": 52000,
+   "list_price": 64200,
+   "sales_index": 1080,
+   "status": "예약판매",
+   "imported": false,
+   "features": [
+    "180g / 스페셜 이너슬리브"
+   ],
+   "reissue_hint": false,
+   "first_seen": "2026-12-17",
+   "in_new": true,
+   "release_date": "2026-12-21",
+   "genre": "가요",
+   "limited": false,
+   "best_rank": 26,
+   "steady_rank": null
+  },
+  {
    "id": "yes24-197964751",
    "store": "YES24",
    "url": "https://www.yes24.com/product/goods/197964751",
@@ -18145,7 +18401,7 @@
    "release_month": "2027년 01월",
    "price": 74100,
    "list_price": 91400,
-   "sales_index": 9012,
+   "sales_index": 10758,
    "status": "예약판매",
    "imported": true,
    "features": [
@@ -18157,7 +18413,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 9,
+   "best_rank": 6,
    "steady_rank": null
   },
   {
@@ -18171,7 +18427,7 @@
    "release_month": "2026년 12월",
    "price": 49000,
    "list_price": 60500,
-   "sales_index": 774,
+   "sales_index": 756,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -18197,7 +18453,7 @@
    "release_month": "2026년 12월",
    "price": 69000,
    "list_price": 85200,
-   "sales_index": 28134,
+   "sales_index": 27492,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -18209,7 +18465,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 24,
+   "best_rank": 23,
    "steady_rank": null
   },
   {
@@ -18295,7 +18551,7 @@
    "release_month": "2026년 12월",
    "price": 49000,
    "list_price": 60490,
-   "sales_index": 18300,
+   "sales_index": 14916,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -18308,7 +18564,7 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 1,
+   "best_rank": 4,
    "steady_rank": null
   },
   {
@@ -18360,7 +18616,7 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": null,
+   "best_rank": 113,
    "steady_rank": null
   },
   {
@@ -18374,7 +18630,7 @@
    "release_month": "2026년 12월",
    "price": 49000,
    "list_price": 60500,
-   "sales_index": 3129,
+   "sales_index": 3189,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -18386,6 +18642,58 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": true,
+   "best_rank": null,
+   "steady_rank": null
+  },
+  {
+   "id": "yes24-205913097",
+   "store": "YES24",
+   "url": "https://www.yes24.com/product/goods/205913097",
+   "image": "https://image.yes24.com/goods/205913097/L",
+   "title": "Ella Fitzgerald / Louis Armstrong (엘라 피츠제럴드 / 루이 암스트롱) - Ella and Louis [올리브 그린 컬러 LP]",
+   "artist": "Ella Fitzgerald",
+   "label": "Primus Records",
+   "release_month": "2026년 12월",
+   "price": 35600,
+   "list_price": 44000,
+   "sales_index": 0,
+   "status": "예약판매",
+   "imported": true,
+   "features": [
+    "180g"
+   ],
+   "reissue_hint": false,
+   "first_seen": "2026-12-17",
+   "in_new": true,
+   "release_date": "2026-12-29",
+   "genre": "JAZZ",
+   "limited": false,
+   "best_rank": null,
+   "steady_rank": null
+  },
+  {
+   "id": "yes24-205916390",
+   "store": "YES24",
+   "url": "https://www.yes24.com/product/goods/205916390",
+   "image": "https://image.yes24.com/goods/205916390/L",
+   "title": "John Coltrane (존 콜트레인) - Giant Steps [LP]",
+   "artist": "John Coltrane, Tommy Flanagan, Wynton Kelly, Art Taylor, Paul Chambers",
+   "label": "Primus Records",
+   "release_month": "2026년 12월",
+   "price": 35600,
+   "list_price": 44000,
+   "sales_index": 0,
+   "status": "예약판매",
+   "imported": true,
+   "features": [
+    "180g"
+   ],
+   "reissue_hint": false,
+   "first_seen": "2026-12-17",
+   "in_new": true,
+   "release_date": "2026-12-29",
+   "genre": "JAZZ",
+   "limited": false,
    "best_rank": null,
    "steady_rank": null
   },
@@ -18426,7 +18734,7 @@
    "release_month": "2026년 12월",
    "price": 47000,
    "list_price": 58000,
-   "sales_index": 1146,
+   "sales_index": 1290,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -18438,7 +18746,7 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 85,
+   "best_rank": 66,
    "steady_rank": null
   },
   {
@@ -18452,8 +18760,8 @@
    "release_month": "2026년 12월",
    "price": 55000,
    "list_price": 67900,
-   "sales_index": 510,
-   "status": "예약판매",
+   "sales_index": 552,
+   "status": "판매중",
    "imported": true,
    "features": [],
    "reissue_hint": false,
@@ -18462,7 +18770,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 54,
+   "best_rank": 49,
    "steady_rank": null
   },
   {
@@ -18981,10 +19289,10 @@
    "title": "극장판 체인소 맨: 레제편 (CHAINSAW MAN THE MOVIE: REZE ARC original soundtrack - summer's end) [퍼플 컬러 LP]",
    "artist": "Kenshi Yonezu",
    "label": "Milan Records",
-   "release_month": "2026년 12월",
+   "release_month": "2027년 01월",
    "price": 59100,
    "list_price": 72900,
-   "sales_index": 2154,
+   "sales_index": 2184,
    "status": "예약판매",
    "imported": true,
    "features": [],
@@ -18994,7 +19302,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 18,
+   "best_rank": 17,
    "steady_rank": null
   },
   {
@@ -19060,7 +19368,7 @@
    "release_month": "2027년 01월",
    "price": 49000,
    "list_price": 60500,
-   "sales_index": 9825,
+   "sales_index": 9939,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -19072,7 +19380,7 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 15,
+   "best_rank": 13,
    "steady_rank": null
   },
   {
@@ -19086,7 +19394,7 @@
    "release_month": "2027년 01월",
    "price": 72800,
    "list_price": 89900,
-   "sales_index": 3996,
+   "sales_index": 4020,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -19098,7 +19406,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 22,
+   "best_rank": 21,
    "steady_rank": null
   },
   {
@@ -19112,7 +19420,7 @@
    "release_month": "2027년 01월",
    "price": 53500,
    "list_price": 66000,
-   "sales_index": 6234,
+   "sales_index": 6288,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -19124,7 +19432,7 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 20,
+   "best_rank": 22,
    "steady_rank": null
   },
   {
@@ -19164,7 +19472,7 @@
    "release_month": "2027년 01월",
    "price": 37600,
    "list_price": 46400,
-   "sales_index": 4242,
+   "sales_index": 2292,
    "status": "일시품절",
    "imported": false,
    "features": [],
@@ -19188,7 +19496,7 @@
    "release_month": "2027년 01월",
    "price": 122400,
    "list_price": 151100,
-   "sales_index": 0,
+   "sales_index": 60,
    "status": "예약판매",
    "imported": true,
    "features": [
@@ -19226,7 +19534,7 @@
    "limited": false,
    "first_seen": "2026-12-16",
    "in_new": true,
-   "best_rank": null,
+   "best_rank": 112,
    "steady_rank": null
   },
   {
@@ -19292,7 +19600,7 @@
    "release_month": "2027년 01월",
    "price": 50500,
    "list_price": 62300,
-   "sales_index": 1527,
+   "sales_index": 1569,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -19392,7 +19700,7 @@
    "release_month": "2027년 01월",
    "price": 66100,
    "list_price": 66100,
-   "sales_index": 8970,
+   "sales_index": 8880,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -19404,7 +19712,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 17,
+   "best_rank": 16,
    "steady_rank": null
   },
   {
@@ -19418,7 +19726,7 @@
    "release_month": "2027년 01월",
    "price": 66100,
    "list_price": 66100,
-   "sales_index": 22731,
+   "sales_index": 22476,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -19430,7 +19738,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 5,
+   "best_rank": 7,
    "steady_rank": null
   },
   {
@@ -19444,7 +19752,7 @@
    "release_month": "2027년 01월",
    "price": 89000,
    "list_price": 89000,
-   "sales_index": 61197,
+   "sales_index": 58362,
    "status": "예약판매",
    "imported": false,
    "features": [],
@@ -19454,7 +19762,7 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 16,
+   "best_rank": 15,
    "steady_rank": null
   },
   {
@@ -19468,7 +19776,7 @@
    "release_month": "2027년 01월",
    "price": 54000,
    "list_price": 66660,
-   "sales_index": 3270,
+   "sales_index": 3102,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -19494,7 +19802,7 @@
    "release_month": "2027년 01월",
    "price": 213800,
    "list_price": 263900,
-   "sales_index": 924,
+   "sales_index": 888,
    "status": "예약판매",
    "imported": true,
    "features": [
@@ -19506,7 +19814,7 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 60,
+   "best_rank": 76,
    "steady_rank": null
   },
   {
@@ -19520,7 +19828,7 @@
    "release_month": "2027년 01월",
    "price": 52000,
    "list_price": 52000,
-   "sales_index": 3510,
+   "sales_index": 4050,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -19546,7 +19854,7 @@
    "release_month": "2027년 01월",
    "price": 59400,
    "list_price": 73300,
-   "sales_index": 1410,
+   "sales_index": 1590,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -19558,7 +19866,7 @@
    "limited": false,
    "first_seen": "2026-12-16",
    "in_new": true,
-   "best_rank": 23,
+   "best_rank": 19,
    "steady_rank": null
   },
   {
@@ -19596,7 +19904,7 @@
    "release_month": "2027년 01월",
    "price": 43200,
    "list_price": 53300,
-   "sales_index": 12,
+   "sales_index": 0,
    "status": "예약판매",
    "imported": true,
    "features": [],
@@ -19620,7 +19928,7 @@
    "release_month": "2027년 01월",
    "price": 49000,
    "list_price": 60500,
-   "sales_index": 22560,
+   "sales_index": 22548,
    "status": "일시품절",
    "imported": false,
    "features": [
@@ -19953,7 +20261,7 @@
    "release_month": "2027년 02월",
    "price": 49400,
    "list_price": 61000,
-   "sales_index": 4044,
+   "sales_index": 3984,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -19965,7 +20273,7 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": null,
+   "best_rank": 118,
    "steady_rank": null
   },
   {
@@ -20005,7 +20313,7 @@
    "release_month": "2027년 02월",
    "price": 69900,
    "list_price": 86300,
-   "sales_index": 50949,
+   "sales_index": 50913,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -20103,7 +20411,7 @@
    "release_month": "2027년 02월",
    "price": 55000,
    "list_price": 67900,
-   "sales_index": 663978,
+   "sales_index": 663915,
    "status": "일시품절",
    "imported": false,
    "features": [
@@ -20129,7 +20437,7 @@
    "release_month": "2027년 02월",
    "price": 74500,
    "list_price": 92000,
-   "sales_index": 1251,
+   "sales_index": 1179,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -20141,7 +20449,7 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 43,
+   "best_rank": 61,
    "steady_rank": null
   },
   {
@@ -20233,7 +20541,7 @@
    "release_month": "2027년 03월",
    "price": 49800,
    "list_price": 61500,
-   "sales_index": 138,
+   "sales_index": 108,
    "status": "예약판매",
    "imported": true,
    "features": [],
@@ -20257,7 +20565,7 @@
    "release_month": "2027년 03월",
    "price": 54900,
    "list_price": 67770,
-   "sales_index": 17718,
+   "sales_index": 18096,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -20269,7 +20577,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 10,
+   "best_rank": 9,
    "steady_rank": null
   },
   {
@@ -20283,7 +20591,7 @@
    "release_month": "2027년 03월",
    "price": 49000,
    "list_price": 60500,
-   "sales_index": 27336,
+   "sales_index": 27060,
    "status": "일시품절",
    "imported": false,
    "features": [
@@ -20295,7 +20603,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 4,
+   "best_rank": 2,
    "steady_rank": null
   },
   {
@@ -20309,7 +20617,7 @@
    "release_month": "2027년 04월",
    "price": 82600,
    "list_price": 102000,
-   "sales_index": 42,
+   "sales_index": 102,
    "status": "예약판매",
    "imported": true,
    "features": [
@@ -20437,7 +20745,7 @@
    "release_month": "2027년 06월",
    "price": 69800,
    "list_price": 86100,
-   "sales_index": 2112,
+   "sales_index": 2070,
    "status": "예약판매",
    "imported": false,
    "features": [
@@ -20449,7 +20757,7 @@
    "limited": true,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 112,
+   "best_rank": 103,
    "steady_rank": null
   },
   {
@@ -20463,7 +20771,7 @@
    "release_month": "2026년 11월",
    "price": 50500,
    "list_price": 62300,
-   "sales_index": 42774,
+   "sales_index": 42360,
    "status": "일시품절",
    "imported": false,
    "features": [
@@ -20473,7 +20781,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": true,
-   "best_rank": 7,
+   "best_rank": 14,
    "steady_rank": null
   },
   {
@@ -20487,7 +20795,7 @@
    "release_month": "2012년 03월",
    "price": 28300,
    "list_price": 34900,
-   "sales_index": 3009,
+   "sales_index": 3039,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -20495,8 +20803,8 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 66,
-   "steady_rank": 20
+   "best_rank": 60,
+   "steady_rank": 19
   },
   {
    "id": "yes24-199913081",
@@ -20689,7 +20997,7 @@
    "release_month": "2023년 05월",
    "price": 45800,
    "list_price": 56500,
-   "sales_index": 6354,
+   "sales_index": 6318,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -20699,7 +21007,7 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 65,
+   "best_rank": 84,
    "steady_rank": 8
   },
   {
@@ -20735,7 +21043,7 @@
    "release_month": "2026년 12월",
    "price": 80800,
    "list_price": 99800,
-   "sales_index": 0,
+   "sales_index": 60,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -20781,7 +21089,7 @@
    "release_month": "2017년 02월",
    "price": 76700,
    "list_price": 94600,
-   "sales_index": 1056,
+   "sales_index": 1002,
    "status": "판매중",
    "imported": true,
    "features": [
@@ -20791,8 +21099,8 @@
    "limited": false,
    "first_seen": "2026-12-10",
    "in_new": false,
-   "best_rank": 119,
-   "steady_rank": 88
+   "best_rank": null,
+   "steady_rank": 94
   },
   {
    "id": "yes24-106188486",
@@ -20816,7 +21124,7 @@
    "first_seen": "2026-12-11",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 98
+   "steady_rank": 100
   },
   {
    "id": "yes24-147562596",
@@ -20947,7 +21255,7 @@
    "release_month": "2019년 10월",
    "price": 31500,
    "list_price": 38800,
-   "sales_index": 3321,
+   "sales_index": 3279,
    "status": "판매중",
    "imported": true,
    "features": [],
@@ -20956,7 +21264,7 @@
    "first_seen": "2026-12-10",
    "in_new": false,
    "best_rank": null,
-   "steady_rank": 17
+   "steady_rank": 16
   },
   {
    "id": "yes24-64430849",
@@ -21000,11 +21308,11 @@
     "180g / 팁-온 게이트폴드 / 커스텀 이너슬리브 / 4p 가사 인서트 / 7인치 포스터 / 포토카드"
    ],
    "reissue_hint": false,
-   "first_seen": "2026-12-16",
    "limited": false,
-   "best_rank": 12,
-   "steady_rank": null,
-   "in_new": false
+   "first_seen": "2026-12-16",
+   "in_new": false,
+   "best_rank": 10,
+   "steady_rank": null
   },
   {
    "id": "yes24-200829011",
@@ -21017,7 +21325,7 @@
    "release_month": "2026년 12월",
    "price": 59400,
    "list_price": 73300,
-   "sales_index": 7380,
+   "sales_index": 7020,
    "status": "일시품절",
    "imported": false,
    "features": [],
